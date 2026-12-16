@@ -1,0 +1,542 @@
+[
+  {
+    "diameter": 0,
+    "strength": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "diameter": 0,
+    "strength": 1,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "diameter": 0,
+    "strength": 39,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "diameter": 0,
+    "strength": 50,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "diameter": 0,
+    "strength": 99,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "diameter": 0,
+    "strength": 100,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "diameter": 0,
+    "strength": 101,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "diameter": 0,
+    "strength": 200,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "diameter": 0,
+    "strength": 255,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "diameter": 1,
+    "strength": 0,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  {
+    "diameter": 1,
+    "strength": 1,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  {
+    "diameter": 1,
+    "strength": 39,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  {
+    "diameter": 1,
+    "strength": 50,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  {
+    "diameter": 1,
+    "strength": 99,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  {
+    "diameter": 1,
+    "strength": 100,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  {
+    "diameter": 1,
+    "strength": 101,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  {
+    "diameter": 1,
+    "strength": 200,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  {
+    "diameter": 1,
+    "strength": 255,
+    "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+  },
+  {
+    "diameter": 2,
+    "strength": 0,
+    "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+  },
+  {
+    "diameter": 2,
+    "strength": 1,
+    "sha256": "433ebf5bc03dffa38536673207a21281612cef5faa9bc7a4d5b9be2fdb12cf1a"
+  },
+  {
+    "diameter": 2,
+    "strength": 39,
+    "sha256": "a40fb80ad4287819ecda5efac01c74c78d7cb00ca5f9eb5f6c0f19bd09936ac1"
+  },
+  {
+    "diameter": 2,
+    "strength": 50,
+    "sha256": "8226952884d05e8a0d647a443de86906f567aab8d72fe8f844a1ce4b255bb396"
+  },
+  {
+    "diameter": 2,
+    "strength": 99,
+    "sha256": "23fc37cf2c184f9dd9207dd543d7a7c77a65173535e1ee437fb2616f363245ea"
+  },
+  {
+    "diameter": 2,
+    "strength": 100,
+    "sha256": "e3820096cb82366b860b8a4e668453a7aaaf423af03bdf289fa308ea03a79332"
+  },
+  {
+    "diameter": 2,
+    "strength": 101,
+    "sha256": "b40711a88c7039756fb8a73827eabe2c0fe5a0346ca7e0a104adc0fc764f528d"
+  },
+  {
+    "diameter": 2,
+    "strength": 200,
+    "sha256": "71557d1c8bac9bbe3cbec8d00bb223a2f372279827064095447e569fbf5a760a"
+  },
+  {
+    "diameter": 2,
+    "strength": 255,
+    "sha256": "8f784a056143fe39c950668743001b1ac86f805fe5664325bc4aa14d06ca3175"
+  },
+  {
+    "diameter": 3,
+    "strength": 0,
+    "sha256": "3e7077fd2f66d689e0cee6a7cf5b37bf2dca7c979af356d0a31cbc5c85605c7d"
+  },
+  {
+    "diameter": 3,
+    "strength": 1,
+    "sha256": "3a40f051d7860323de7dc25da2f7c03f7727837c16e9c7a208c217e6c11ba57d"
+  },
+  {
+    "diameter": 3,
+    "strength": 39,
+    "sha256": "549b619e85421b9a1db6ae8b33bde29fdea2bd5c78ffcfd4c96c0187fa05bba1"
+  },
+  {
+    "diameter": 3,
+    "strength": 50,
+    "sha256": "8ccece11d923d66581b34e94083663fdecfcd5bcf7fd8f62e81aa2072786524d"
+  },
+  {
+    "diameter": 3,
+    "strength": 99,
+    "sha256": "e1aa640f56c53a4c66014de5d651eb2b468c112443652a86ca9d9da587f9f008"
+  },
+  {
+    "diameter": 3,
+    "strength": 100,
+    "sha256": "a13618f8eeb32546713cd2d932a1fa89d9f1da44b44859dd2cd27b64d5f72538"
+  },
+  {
+    "diameter": 3,
+    "strength": 101,
+    "sha256": "cdb032de4c6cb506da0606e0934e69ad1ae64773ffaa76f9d6e28192067c43cf"
+  },
+  {
+    "diameter": 3,
+    "strength": 200,
+    "sha256": "508082b239a50dd60b0bd6a85f0cb49e765bbfba8256331f13abfa392dc80250"
+  },
+  {
+    "diameter": 3,
+    "strength": 255,
+    "sha256": "ca90dec549a778ba6b241d66c93c35122a816ac32db6b80c26a112cb66517b02"
+  },
+  {
+    "diameter": 10,
+    "strength": 0,
+    "sha256": "cd00e292c5970d3c5e2f0ffa5171e555bc46bfc4faddfb4a418b6840b86e79a3"
+  },
+  {
+    "diameter": 10,
+    "strength": 1,
+    "sha256": "6529fcf9aa301178802d819f7de2e467f16eb3acc79af34b41a999da2819ac57"
+  },
+  {
+    "diameter": 10,
+    "strength": 39,
+    "sha256": "8e3eb889ec17b6493bf122d5971cb7edaa4a03c293f344965dfee61090bf6f42"
+  },
+  {
+    "diameter": 10,
+    "strength": 50,
+    "sha256": "6d4b313c80b8fac9dee6fe9b3a06823f133b12d7b3e50386d17704ed33575ea7"
+  },
+  {
+    "diameter": 10,
+    "strength": 99,
+    "sha256": "b60567b8eba464570da181718a7cda9d38e24f7f2b219b82c6272d1e5f923667"
+  },
+  {
+    "diameter": 10,
+    "strength": 100,
+    "sha256": "58a34b68e8128c67c55a579bb39289a7033c45be1b76c8035b0abd0a93dfd831"
+  },
+  {
+    "diameter": 10,
+    "strength": 101,
+    "sha256": "4698f3ed3840c82a9b20a5f331121126fa5a228dcb8c13e428505e0f933c642f"
+  },
+  {
+    "diameter": 10,
+    "strength": 200,
+    "sha256": "dfb427d9db7f43493e2e5c9eca7ffcb6c4744a1b81e4cc3dfe7cbcbdfd505997"
+  },
+  {
+    "diameter": 10,
+    "strength": 255,
+    "sha256": "9711e071853162f8b9ee5cab030149b1a9afcf37be6113bba29dc92b4af6d3da"
+  },
+  {
+    "diameter": 11,
+    "strength": 0,
+    "sha256": "d8129de4286dc4fd245c7776b51d76aaa727956e8fc88ff928eb69ff7fc17e0b"
+  },
+  {
+    "diameter": 11,
+    "strength": 1,
+    "sha256": "36d969b2e96c049cf31971ad5ee25f08f26d462bd317d45dcf37fc97ca8f5ce5"
+  },
+  {
+    "diameter": 11,
+    "strength": 39,
+    "sha256": "8402ad92ffd90d74ed97d95d3bc8387e666f5a7a39fe2201fba082632c69bab7"
+  },
+  {
+    "diameter": 11,
+    "strength": 50,
+    "sha256": "d921aaf80b8640fcff7c1f70c7a4eec2bdc5fa31cdbbc12804ed6c3a1c6f6f24"
+  },
+  {
+    "diameter": 11,
+    "strength": 99,
+    "sha256": "b2f7e5787d137517d842a11603755829d0e34c04fb80e130d43801540ead61ab"
+  },
+  {
+    "diameter": 11,
+    "strength": 100,
+    "sha256": "72eed0e16ead519d0222433b288b238634cb475cd03693bb9adfc016d618a560"
+  },
+  {
+    "diameter": 11,
+    "strength": 101,
+    "sha256": "e63124cc7bd7bd4b5140826993d5f7b0bb5870ac9d7a79a0a5d7069f55b66c1e"
+  },
+  {
+    "diameter": 11,
+    "strength": 200,
+    "sha256": "9ccde711e4639222690ef9177722bf6e4dc9be1633bdc441bd8e8b7137226d19"
+  },
+  {
+    "diameter": 11,
+    "strength": 255,
+    "sha256": "d54722914d202b017dec7987f1f98f95da6751c7f2b938a9b0c9f12a64b4778f"
+  },
+  {
+    "diameter": 80,
+    "strength": 0,
+    "sha256": "56a43ef88ddfcd0f56f7dd973312c0e73d62f59655c01d7b4e59aaa3be8b3fb6"
+  },
+  {
+    "diameter": 80,
+    "strength": 1,
+    "sha256": "a51f78deed133015fb025eb85b791b7053207736e24ea387ff6620c77275584c"
+  },
+  {
+    "diameter": 80,
+    "strength": 39,
+    "sha256": "f3e2e20aaf0b6095cb94baf70f2f55147c18080c72e83698e6c9feec7747dafd"
+  },
+  {
+    "diameter": 80,
+    "strength": 50,
+    "sha256": "8369fc879439fae932efd01cb3c0e2ff586801bb83d189e8594c944b48f5da04"
+  },
+  {
+    "diameter": 80,
+    "strength": 99,
+    "sha256": "0c770eb989d67c8e9f8ebe0c4f14da45c3a8512e749ff01dd9c50ec351c1b07a"
+  },
+  {
+    "diameter": 80,
+    "strength": 100,
+    "sha256": "9891e272b04c87e109ed2844e886f4fd5daecf4fdb1011aca3d4abe60f59cc12"
+  },
+  {
+    "diameter": 80,
+    "strength": 101,
+    "sha256": "3954e509297678be6fb76482cbb49f0005934c8ca8ae48c89524217902398c8a"
+  },
+  {
+    "diameter": 80,
+    "strength": 200,
+    "sha256": "6073e84ef27df6c0faea204703f099dac93ca8556ffd978bc861db69ed9340d1"
+  },
+  {
+    "diameter": 80,
+    "strength": 255,
+    "sha256": "b2558a36dd4efb9324e1923ae1b25940b75264addca548fc909ef42bab7d9127"
+  },
+  {
+    "diameter": 125,
+    "strength": 0,
+    "sha256": "0e98028787e4997cec29a14a345ef42cf9394ede7560dbf23e9d5f9a48d8d0be"
+  },
+  {
+    "diameter": 125,
+    "strength": 1,
+    "sha256": "a527c9dd4e990a924322a087c216793ce7c4a433514202ea939891d306096857"
+  },
+  {
+    "diameter": 125,
+    "strength": 39,
+    "sha256": "71621a11244e08178f005cd191ddd9c15c7defd8c098b4d3f11eaae3343dce11"
+  },
+  {
+    "diameter": 125,
+    "strength": 50,
+    "sha256": "8a0ec5d8900968e9391162d59b559b0a7d706da8f734b8697f3fd366a7a3cd6e"
+  },
+  {
+    "diameter": 125,
+    "strength": 99,
+    "sha256": "a832b639efd954bdb0fdca9c95368869233b0171e2a31370e92e34d7434dccbf"
+  },
+  {
+    "diameter": 125,
+    "strength": 100,
+    "sha256": "dac5e074c9031e4f5294f345fac44a88339f4e2a2c9d206f618fb93f7899d9c7"
+  },
+  {
+    "diameter": 125,
+    "strength": 101,
+    "sha256": "914aff931ae40891cbde11994bb2798432535f6c0504ff50f343fb74ebd92886"
+  },
+  {
+    "diameter": 125,
+    "strength": 200,
+    "sha256": "d40ee1d53d2d9c752f0de49ccf25872f2829ab2903314e1dc15bca190862b400"
+  },
+  {
+    "diameter": 125,
+    "strength": 255,
+    "sha256": "39d2a76771716b781415fce47b3c58745f4231ebcf580ad554045a1f0cb64fae"
+  },
+  {
+    "diameter": 170,
+    "strength": 0,
+    "sha256": "9d743f1fd88109240611a5f347bb7ad8435957280341e8c0794efda4d5791106"
+  },
+  {
+    "diameter": 170,
+    "strength": 1,
+    "sha256": "e159e0188b41f7de7fe927ed91c39fea53be402130b2471fb362fef874ad4829"
+  },
+  {
+    "diameter": 170,
+    "strength": 39,
+    "sha256": "0b297457302c843d0a116161f33e5b40aa2a1a74181cf96a3e2b8100869ab712"
+  },
+  {
+    "diameter": 170,
+    "strength": 50,
+    "sha256": "e108883366c15ba92e30714de538f9e4bf62b20296eed6f506f6b62574a830e6"
+  },
+  {
+    "diameter": 170,
+    "strength": 99,
+    "sha256": "b79a0dc02c29af460da04f9449c6e3817989d6b344b3983ffe6af50a5f16fd78"
+  },
+  {
+    "diameter": 170,
+    "strength": 100,
+    "sha256": "3b80cb0de7c75690366f45abecced3ac2d40a632fe2c98073cfd37e3bf9e4d79"
+  },
+  {
+    "diameter": 170,
+    "strength": 101,
+    "sha256": "922feeb510950bf64eff4ebae646539503d3eb7e53092d768ca19f46730b1dd5"
+  },
+  {
+    "diameter": 170,
+    "strength": 200,
+    "sha256": "2ba5152b1091bd11091fce96b34f60e94c6e5f61e797a60483f96e29ca5a033e"
+  },
+  {
+    "diameter": 170,
+    "strength": 255,
+    "sha256": "c37bf172605e27b4a6cfe9c8f22de396ddaa4657b228cb12ace2f0202238172e"
+  },
+  {
+    "diameter": 220,
+    "strength": 0,
+    "sha256": "622dd68570e9a7820edf6e72d56357523a889a4a7cb687661dc809573037e203"
+  },
+  {
+    "diameter": 220,
+    "strength": 1,
+    "sha256": "9956abe601e39815e0c09d720f3237b1f0899f9d32991a0a9894ec71ec9d3479"
+  },
+  {
+    "diameter": 220,
+    "strength": 39,
+    "sha256": "e6f572de18b8f12f97b1d6240983207b8cf1ebdbaa93197133d40719e082e7b7"
+  },
+  {
+    "diameter": 220,
+    "strength": 50,
+    "sha256": "3269d6e3bb588871fc3ea43e22cb7295825ef9257dd78be71a9cabfc0dcdce88"
+  },
+  {
+    "diameter": 220,
+    "strength": 99,
+    "sha256": "df65fa939458e5c6976793b49aec6d166d7b3c825d4d5beb7fa0dfee9aefd00b"
+  },
+  {
+    "diameter": 220,
+    "strength": 100,
+    "sha256": "b0873343bbd499db932c5f8f195987721eab373ffd27a20b1c6cb80b105f7f12"
+  },
+  {
+    "diameter": 220,
+    "strength": 101,
+    "sha256": "9ef39d5c2ea20e02b1dc38a47e6e315ea4c6668be8a095f41f0712fccc58bcb6"
+  },
+  {
+    "diameter": 220,
+    "strength": 200,
+    "sha256": "31ae121a463eb065735be6b0102a5a14cafcdb50587b219db3c3f948bbe12f17"
+  },
+  {
+    "diameter": 220,
+    "strength": 255,
+    "sha256": "29d04167331db09292122faa2f129497cfc3518bf82a7eca7ea40ed077332570"
+  },
+  {
+    "diameter": 250,
+    "strength": 0,
+    "sha256": "bec6f8a2c6f6f6e7ba35479aa867e6efaaaa5eedea8bf543b45d5a6c3a095809"
+  },
+  {
+    "diameter": 250,
+    "strength": 1,
+    "sha256": "052657b47dd28592a9d69d4e88d8dd49da1beb7d2b8b05231e8c71d867cb33cb"
+  },
+  {
+    "diameter": 250,
+    "strength": 39,
+    "sha256": "4c23ec9b5745cea7a2413e8921568f326f10e55a48ef6a169143ab62e832267c"
+  },
+  {
+    "diameter": 250,
+    "strength": 50,
+    "sha256": "a3ee293c4a9b4f4defb25843bb3460e3254d919afe9557a23a8b0958b512db66"
+  },
+  {
+    "diameter": 250,
+    "strength": 99,
+    "sha256": "c9081cd6972062bb16a9bf1078c604bc845db4c53c70259705eb88d8e68776be"
+  },
+  {
+    "diameter": 250,
+    "strength": 100,
+    "sha256": "feed61bc5ba679e7e7eeef343d42834c4310a33487078ec785ae07e8e890e1c4"
+  },
+  {
+    "diameter": 250,
+    "strength": 101,
+    "sha256": "21ef1b1f8ee44bf4e347a70ccd9551b88c2a098efedb6399a086541c5ef1cf5e"
+  },
+  {
+    "diameter": 250,
+    "strength": 200,
+    "sha256": "95b71ffc62783576b4a1f09651da8224b360fe05666047492a0cf6d1f7985903"
+  },
+  {
+    "diameter": 250,
+    "strength": 255,
+    "sha256": "d93b3841f03f7ab4418700ee8bd71e71f903d38f70282ad4faa25b6d452e1c17"
+  },
+  {
+    "diameter": 300,
+    "strength": 0,
+    "sha256": "bec6f8a2c6f6f6e7ba35479aa867e6efaaaa5eedea8bf543b45d5a6c3a095809"
+  },
+  {
+    "diameter": 300,
+    "strength": 1,
+    "sha256": "052657b47dd28592a9d69d4e88d8dd49da1beb7d2b8b05231e8c71d867cb33cb"
+  },
+  {
+    "diameter": 300,
+    "strength": 39,
+    "sha256": "4c23ec9b5745cea7a2413e8921568f326f10e55a48ef6a169143ab62e832267c"
+  },
+  {
+    "diameter": 300,
+    "strength": 50,
+    "sha256": "a3ee293c4a9b4f4defb25843bb3460e3254d919afe9557a23a8b0958b512db66"
+  },
+  {
+    "diameter": 300,
+    "strength": 99,
+    "sha256": "c9081cd6972062bb16a9bf1078c604bc845db4c53c70259705eb88d8e68776be"
+  },
+  {
+    "diameter": 300,
+    "strength": 100,
+    "sha256": "feed61bc5ba679e7e7eeef343d42834c4310a33487078ec785ae07e8e890e1c4"
+  },
+  {
+    "diameter": 300,
+    "strength": 101,
+    "sha256": "21ef1b1f8ee44bf4e347a70ccd9551b88c2a098efedb6399a086541c5ef1cf5e"
+  },
+  {
+    "diameter": 300,
+    "strength": 200,
+    "sha256": "95b71ffc62783576b4a1f09651da8224b360fe05666047492a0cf6d1f7985903"
+  },
+  {
+    "diameter": 300,
+    "strength": 255,
+    "sha256": "d93b3841f03f7ab4418700ee8bd71e71f903d38f70282ad4faa25b6d452e1c17"
+  }
+]

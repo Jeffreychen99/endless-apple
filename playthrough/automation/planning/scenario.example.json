@@ -1,0 +1,31 @@
+{
+  "description": "SYNTHETIC demonstration only; replace every timing/rate/state before planning play.",
+  "remaining_xp": 600000,
+  "starting_eons": 1000,
+  "reserve_eons": 1000,
+  "hunt_xp_per_min": 2000,
+  "common_endpoint": "hunt",
+  "candidates": [
+    {
+      "id": "retain-current",
+      "eligible": true,
+      "runner_validated": true,
+      "endpoint": "hunt",
+      "minutes_low": 0,
+      "minutes_high": 0,
+      "xp": 0,
+      "net_eons": 0
+    },
+    {
+      "id": "example-upgrade",
+      "eligible": true,
+      "runner_validated": true,
+      "endpoint": "hunt",
+      "minutes_low": 25,
+      "minutes_high": 35,
+      "xp": 0,
+      "net_eons": 0,
+      "subsequent_xp_per_min": 2500
+    }
+  ]
+}

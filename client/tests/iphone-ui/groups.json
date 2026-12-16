@@ -1,0 +1,23 @@
+{
+  "hud-feedback": [
+    "testVitalsUpdateWithoutWorldRenderOrHudLayout",
+    "testSpellTargetHighlightAndReview",
+    "testQuickCastAssignmentAndUse",
+    "testStableActionUpdatesAvoidLayoutAndKeepReadinessLive"
+  ],
+  "lifecycle": [
+    "testPlayerHealReviewCancelsOnBackground",
+    "testFramePipelineRetainsImagesAcrossMapAndLifecycle",
+    "testVitalsDisplayCallbackTiming"
+  ],
+  "session": [
+    "testSessionVitalsReceiveToDisplay",
+    "testHudTeardownWithActiveSkillReview",
+    "testSessionFeatureBindingsRefuseUnavailableActions"
+  ],
+  "movement-runtime": [
+    "testSessionMovementAndDash",
+    "testDashInputRetainsHeldDirection",
+    "testWalkingAtMinimumZoomWithoutHaze"
+  ]
+}

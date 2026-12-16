@@ -1,0 +1,40 @@
+EO Hand Painted Pixel Regular — G3 refined, November 13, 2026
+
+The user approved G3 refined lettering, followed by screw-free button frames.
+The approved-g3.png source is the saved generated mockup in
+client/docs/references/buttons/g3-refined-no-screws.png. The runtime font derives
+the actual painted Login, Delete, View, Credits, Create, Account, Paperdoll and
+Loadouts contours as case-sensitive required ligatures. The capital L and
+lowercase l are extracted directly from the approved sample row. Their defining
+soft compact capital and looped lowercase shapes are not inferred from another font.
+
+Fidelity correction after actual iPhone review: derive-g3-action-glyphs.py extracts
+21 reusable glyphs from unambiguous connected cream-paint components in G3.
+Connect and Password now use actual approved C/o/n/e/c/t/P/a/s/w/r/d shapes,
+not companion-atlas approximations. g3-glyphs.json records each source word;
+joined groups are never sliced through their diagonal strokes. Actual repeated
+painted forms supply contextual alternates with stable metric boxes.
+
+The matching complete alphabet g3-alphabet.png was produced using the built-in
+image_gen tool with G3 as reference. See G3-ALPHABET-PROMPT.txt. Only letters absent from the approved word set
+and digits are compiled from this companion atlas with consistent proportions;
+component cleanup removes neighboring cell fragments. The font uses a 48-pixel
+cap grid and approximately 31-pixel x-height, solid opaque contours and subtle bitmap steps.
+Punctuation is adapted from Carter One (SIL OFL 1.1), already distributed with
+the client. See OFL.txt. No original game-client pixels are included in this font.
+
+Contextual alternates for a,c,e,n,o,r,s,t,C have small contour differences with
+identical advance and baseline metrics. CoreText chooses them deterministically;
+there is no random per-frame jitter. Paint color and outline remain runtime
+properties, independent of font contours and wood artwork.
+
+Regenerate approved masks: .local/font-tools/bin/python client/scripts/derive-g3-action-glyphs.py
+Regenerate font: .local/font-tools/bin/python client/scripts/build-action-font.py
+Verify native shaping: swift client/scripts/check-action-font.swift
+The committed TTF is bundled directly; ordinary builds need no generation/network.
+The compiler needs Pillow/fontTools and the existing .local/ui-fonts/CarterOne.ttf.
+
+Earlier D6A sources are retained as historical design inputs only and are no
+longer read by the production font compiler. This font is custom matching art,
+not a recovered original game typeface. Native proof and app-size acceptance
+must be compared to G3; the existence of a TTF alone is not visual validation.

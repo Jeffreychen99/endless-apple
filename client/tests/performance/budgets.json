@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "profile": {
+    "width": 390,
+    "height": 700,
+    "minimumSamples": 120,
+    "minimumWarmup": 30
+  },
+  "note": "Stable scenarios allow16 bytes/frame above measured allocations, catching an extra boxed enumerator. Effects allow10% plus128 bytes for clock-dependent warmed sprite/cache variation. CPU timing is informational. Rebaseline only after reviewing a justified workload/runtime change.",
+  "counters": {
+    "idleFramesFor1000UnchangedTicks": 0
+  },
+  "scenarios": {
+    "Idle": {
+      "captureBytesPerFrame": {
+        "baseline": 360,
+        "maximum": 376
+      },
+      "renderBytesPerFrame": {
+        "baseline": 737,
+        "maximum": 753
+      }
+    },
+    "Walking": {
+      "captureBytesPerFrame": {
+        "baseline": 592,
+        "maximum": 608
+      },
+      "renderBytesPerFrame": {
+        "baseline": 2976,
+        "maximum": 2992
+      }
+    },
+    "Crowded": {
+      "captureBytesPerFrame": {
+        "baseline": 360,
+        "maximum": 376
+      },
+      "renderBytesPerFrame": {
+        "baseline": 1473,
+        "maximum": 1489
+      }
+    },
+    "Effects": {
+      "captureBytesPerFrame": {
+        "baseline": 6776,
+        "maximum": 7581
+      },
+      "renderBytesPerFrame": {
+        "baseline": 7081,
+        "maximum": 7917
+      }
+    }
+  }
+}

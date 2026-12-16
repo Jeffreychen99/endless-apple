@@ -1,0 +1,8 @@
+<Project>
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)*.cs" Link="Host/%(Filename)%(Extension)" />
+    <Compile Include="$(MSBuildThisFileDirectory)../../tests/support/*.cs" Condition="'$(Configuration)' == 'Debug'" Link="Host/Diagnostics/Fixtures/%(Filename)%(Extension)" />
+    <Compile Include="$(MSBuildThisFileDirectory)diagnostics/*.cs" Link="Host/Diagnostics/%(Filename)%(Extension)" />
+    <Compile Include="$(MSBuildThisFileDirectory)../platform/apple/*.cs" Link="Platform/Apple/%(Filename)%(Extension)" />
+  </ItemGroup>
+</Project>

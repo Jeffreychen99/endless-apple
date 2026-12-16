@@ -1,0 +1,53 @@
+{
+  "dialect": "official-0.4.58",
+  "evidence": "WorldShop.cs; current ten-byte descriptor and existing tested buy/sell layouts",
+  "family": 242,
+  "variants": [
+    {
+      "name": "Buy",
+      "action": 34,
+      "bodyLength": 22,
+      "fields": {
+        "Amount": [
+          10,
+          4
+        ],
+        "Gold": [
+          14,
+          4
+        ],
+        "Weight": [
+          18,
+          2
+        ],
+        "Capacity": [
+          20,
+          2
+        ]
+      }
+    },
+    {
+      "name": "Sell",
+      "action": 33,
+      "bodyLength": 30,
+      "fields": {
+        "Amount": [
+          14,
+          4
+        ],
+        "Gold": [
+          22,
+          4
+        ],
+        "Weight": [
+          26,
+          2
+        ],
+        "Capacity": [
+          28,
+          2
+        ]
+      }
+    }
+  ]
+}

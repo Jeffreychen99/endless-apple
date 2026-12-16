@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OfficialAssetsRoot Condition="'$(OfficialAssetsRoot)' == ''">$(MSBuildThisFileDirectory)../../../.local/official-0461</OfficialAssetsRoot>
+    <TargetFramework>net10.0-ios</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <SupportedOSPlatformVersion>15.0</SupportedOSPlatformVersion>
+    <ApplicationId>dev.endlessapple.client</ApplicationId>
+    <AppBundleManifest>$(MSBuildThisFileDirectory)Info.plist</AppBundleManifest>
+    <ApplicationTitle>Endless Apple</ApplicationTitle>
+    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationDisplayVersion>0.1.0</ApplicationDisplayVersion>
+    <AppIcon>AppIcon</AppIcon>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(EnableFrameProfiling)' == 'true'">
+    <DefineConstants>$(DefineConstants);FRAME_PROFILE</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <ImageAsset Include="Assets.xcassets/**/*" />
+  </ItemGroup>
+  <Target Name="CheckIPhoneWorldAssets" BeforeTargets="PrepareForBuild" Condition="'$(DesignTimeBuild)' != 'true'">
+    <Error Condition="!Exists('$(OfficialAssetsRoot)/data/pub/dat_res001.epf')" Text="The iPhone build requires the official 0.4.61 world assets. Extract the release to .local/official-0461 or set OfficialAssetsRoot." />
+    <!-- Both releases contain dat_res001. Check the map and wall archive together
+         so a server map refresh cannot silently select unrelated wall sprites. -->
+    <GetFileHash Files="$(OfficialAssetsRoot)/data/maps/01178.emf" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="_HubMapHash" />
+    </GetFileHash>
+    <GetFileHash Files="$(OfficialAssetsRoot)/gfx/gfx009.egf" Algorithm="SHA256">
+      <Output TaskParameter="Hash" PropertyName="_WallArtHash" />
+    </GetFileHash>
+    <Error Condition="'$(_HubMapHash)' != '56d8c5fcd2fd7d1263ca03b4287258a5c0f519f53dd89ecc2e1fed119d32c10f' or '$(_WallArtHash)' != '60db9ad3aeb369649f8fe849bfff51d33e9997528dc6c0f0332488b0f1d1ad34'"
+           Text="Nightmare Hub and wall graphics must match the official 0.4.61 release. Check OfficialAssetsRoot for stale or mixed assets." />
+  </Target>
+  <!-- Incremental builds do not remove maps dropped from the source release. -->
+  <Target Name="PruneStaleIPhoneMaps" BeforeTargets="_CollectBundleResources" DependsOnTargets="_GenerateBundleName"
+          Condition="'$(DesignTimeBuild)' != 'true' and Exists('$(OfficialAssetsRoot)/data/pub/dat_res001.epf')">
+    <ItemGroup>
+      <_StaleIPhoneMap Include="$(AppBundleDir)/WorldAssets/data/maps/*.emf" Condition="'$(AppBundleDir)' != ''" />
+      <_StaleIPhoneMap Remove="@(_StaleIPhoneMap)"
+                     Condition="Exists('$(OfficialAssetsRoot)/data/maps/%(_StaleIPhoneMap.Filename)%(_StaleIPhoneMap.Extension)')" />
+    </ItemGroup>
+    <Delete Files="@(_StaleIPhoneMap)" />
+  </Target>
+  <Import Project="../host/SharedHost.projitems" />
+  <Import Project="../presentation/SharedPresentation.projitems" />
+  <Import Project="../resources/SharedClientResources.props" />
+</Project>

@@ -1,0 +1,11 @@
+<Project>
+  <PropertyGroup>
+    <!-- Apple builds use SDK10 while offline validation/tools use SDK8.
+         Keep both restore intermediates and compiled outputs independent. -->
+    <_EndlessEngineSdk>$([System.IO.Path]::GetFileName('$(MSBuildToolsPath)'))</_EndlessEngineSdk>
+    <BaseIntermediateOutputPath>obj/sdk-$(_EndlessEngineSdk)/</BaseIntermediateOutputPath>
+    <BaseOutputPath>bin/sdk-$(_EndlessEngineSdk)/</BaseOutputPath>
+    <!-- Old default outputs may still exist; never compile their generated C#. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);obj/**;bin/**</DefaultItemExcludes>
+  </PropertyGroup>
+</Project>

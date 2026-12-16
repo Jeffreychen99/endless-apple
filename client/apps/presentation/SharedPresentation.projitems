@@ -1,0 +1,5 @@
+<Project>
+  <!-- UIKit views/presenters are compiled by both Apple hosts; neither owns another's views. -->
+  <ItemGroup><Compile Include="$(MSBuildThisFileDirectory)*.cs" Link="Presentation/%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup><ProjectReference Include="$(MSBuildThisFileDirectory)../session-core/Endless.SessionCore.csproj" /></ItemGroup>
+</Project>

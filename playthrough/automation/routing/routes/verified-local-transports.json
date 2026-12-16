@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "equivalentFingerprints": {
+    "1178": {
+      "48e693ab797e3fc4863c18bf62260e27036d60f0057d23942acf564c051454f5": [
+        "56d8c5fcd2fd7d1263ca03b4287258a5c0f519f53dd89ecc2e1fed119d32c10f"
+      ]
+    }
+  },
+  "links": [
+    {
+      "mapId": 1178,
+      "fingerprint": "48e693ab797e3fc4863c18bf62260e27036d60f0057d23942acf564c051454f5",
+      "approach": [
+        27,
+        43
+      ],
+      "seat": [
+        27,
+        42
+      ],
+      "arrival": [
+        26,
+        32
+      ],
+      "clearance": [
+        26,
+        33
+      ],
+      "evidence": "November23 first Hub bed confirmed; December2 controlled seat/arrival/stand confirmed in bogoman-corner-control-20261202-manual log. Reverse not assumed.",
+      "approachWaypoints": [
+        [
+          29,
+          46
+        ],
+        [
+          27,
+          45
+        ]
+      ]
+    },
+    {
+      "mapId": 1178,
+      "fingerprint": "48e693ab797e3fc4863c18bf62260e27036d60f0057d23942acf564c051454f5",
+      "approach": [
+        40,
+        14
+      ],
+      "seat": [
+        39,
+        14
+      ],
+      "arrival": [
+        50,
+        14
+      ],
+      "clearance": [
+        51,
+        14
+      ],
+      "evidence": "December 2 Lucky Dreams guided traversal; server-observed seat transfer and standing area.",
+      "approachWaypoints": [
+        [
+          26,
+          17
+        ],
+        [
+          26,
+          11
+        ],
+        [
+          40,
+          11
+        ],
+        [
+          41,
+          14
+        ]
+      ],
+      "recoverBeforeApproach": true
+    },
+    {
+      "mapId": 1178,
+      "fingerprint": "48e693ab797e3fc4863c18bf62260e27036d60f0057d23942acf564c051454f5",
+      "approach": [
+        26,
+        19
+      ],
+      "seat": [
+        25,
+        19
+      ],
+      "arrival": [
+        10,
+        18
+      ],
+      "clearance": [
+        11,
+        18
+      ],
+      "evidence": "December 2 Lucky Dreams guided traversal; server-observed seat transfer and standing area."
+    },
+    {
+      "mapId": 1178,
+      "fingerprint": "48e693ab797e3fc4863c18bf62260e27036d60f0057d23942acf564c051454f5",
+      "approach": [
+        11,
+        18
+      ],
+      "seat": [
+        10,
+        18
+      ],
+      "arrival": [
+        25,
+        19
+      ],
+      "clearance": [
+        26,
+        19
+      ],
+      "evidence": "December 2 Lucky Dreams guided traversal; server-observed seat transfer and standing area."
+    },
+    {
+      "mapId": 1178,
+      "fingerprint": "48e693ab797e3fc4863c18bf62260e27036d60f0057d23942acf564c051454f5",
+      "approach": [
+        51,
+        14
+      ],
+      "seat": [
+        50,
+        14
+      ],
+      "arrival": [
+        39,
+        14
+      ],
+      "clearance": [
+        40,
+        14
+      ],
+      "evidence": "Verified transport: seated at (50,14), returned to the central room and confirmed standing at (40,14)."
+    }
+  ]
+}

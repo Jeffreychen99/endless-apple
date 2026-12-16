@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../protocol/Endless.Protocol.csproj" /></ItemGroup>
+  <!-- Local artwork is optional for source-only protocol builds. -->
+  <ItemGroup>
+    <EmbeddedResource Condition="Exists('../source-assets/BitmapFonts/sans_11px.glyphs')" Include="../source-assets/BitmapFonts/sans_11px.glyphs" LogicalName="DesktopPixelFont" />
+    <EmbeddedResource Condition="Exists('../source-assets/ChatBubble/desktop-bubble.rgba')" Include="../source-assets/ChatBubble/desktop-bubble.rgba" LogicalName="DesktopSpeechPieces" />
+  </ItemGroup>
+  <ItemGroup><InternalsVisibleTo Include="Endless.Protocol.Tests" /></ItemGroup>
+</Project>

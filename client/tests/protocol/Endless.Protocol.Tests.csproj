@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><TreatWarningsAsErrors>true</TreatWarningsAsErrors></PropertyGroup>
+  <ItemGroup><ProjectReference Include="../../engine/protocol/Endless.Protocol.csproj" /><ProjectReference Include="../../engine/world/Endless.World.csproj" /></ItemGroup>
+  <ItemGroup><ProjectReference Include="../../../tools/playtest/controller/Endless.Playtest.csproj" /></ItemGroup>
+  <ItemGroup><Compile Include="../support/*.cs" Link="Support/%(Filename)%(Extension)" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="fixtures/desktop-particle-reference.json" LogicalName="DesktopParticleReference" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="fixtures/desktop-glow-reference.json" LogicalName="DesktopGlowReference" /></ItemGroup>
+  <ItemGroup><EmbeddedResource Include="fixtures/protocol-reference-vectors.json" LogicalName="ProtocolReferenceVectors" /></ItemGroup>
+  <ItemGroup><ProjectReference Include="../../apps/session-core/Endless.SessionCore.csproj" /></ItemGroup>
+</Project>

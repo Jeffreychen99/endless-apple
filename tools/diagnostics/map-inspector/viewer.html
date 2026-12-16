@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>EO routing inspector</title>
+<style>body{margin:0;background:#171714;color:#eee4c9;font:16px system-ui}header{padding:18px;border-bottom:1px solid #80663b}h1{font-size:24px;margin:0 0 8px;color:#e5bd70}p{margin:6px 0}label{display:inline-block;margin:8px 16px 0 0}main{padding:16px;overflow:auto}canvas{image-rendering:pixelated;max-width:100%;background:#29271e;border:1px solid #80663b}#details{min-height:24px}small{color:#bbb}</style>
+<header><h1 id="title"></h1><p id="route"></p><p>Gray: blocked · Red edges: blocked direction · Gold: resource · Purple: portal · Orange: occupied · Teal: learned loss of pursuit</p><small>Learned bits are observations, not guaranteed safe zones. Unmarked tiles are unknown. Static maps do not establish current door state, occupancy or ore availability.</small><div><label><input id="edges" type="checkbox" checked>Collision edges</label><label><input id="learned" type="checkbox" checked>Learned boundaries</label><label><input id="path" type="checkbox" checked>Planned path</label></div></header>
+<main><p id="details">Point at a tile to inspect coordinates and metadata.</p><canvas id="map" aria-label="Offline collision, resource and routing map"></canvas></main>
+<script>
+const data=/*INSPECTOR_DATA*/;
+const canvas=document.getElementById('map'),ctx=canvas.getContext('2d'),size=20,density=Math.min(1,2048/(Math.max(data.Width,data.Height)*size));
+canvas.width=Math.ceil(data.Width*size*density);canvas.height=Math.ceil(data.Height*size*density);ctx.scale(density,density);
+document.getElementById('title').textContent=data.Name+' · Map '+data.mapId;
+document.getElementById('route').textContent=data.routeStatus+' · '+(data.snapshot?'Supplied snapshot':'Static geometry only')+(data.definition?' · NPC definition '+data.definition:'');
+function draw(){
+ ctx.clearRect(0,0,data.Width*size,data.Height*size);
+ for(const c of data.cells){const x=c.x*size,y=c.y*size;ctx.fillStyle=c.walk?'#393b2f':'#666460';ctx.fillRect(x,y,size-1,size-1);
+ if(c.learned&&document.getElementById('learned').checked){ctx.fillStyle='#197f80';ctx.fillRect(x+2,y+2,size-5,size-5);}
+ if(c.portal!==null){ctx.fillStyle='#c17ce0';ctx.fillRect(x+5,y+5,9,9);}
+ if(c.resource!==null){ctx.fillStyle='#f3cc50';ctx.fillRect(x+5,y+5,9,9);}
+ if(c.occupied){ctx.fillStyle='#f68c38';ctx.beginPath();ctx.arc(x+10,y+10,5,0,Math.PI*2);ctx.fill();}
+ if(document.getElementById('edges').checked){ctx.strokeStyle='#c35b50';ctx.lineWidth=2;const lines=[[x,y+size,x+size,y+size],[x,y,x,y+size],[x,y,x+size,y],[x+size,y,x+size,y+size]];for(let d=0;d<4;d++)if(c.edges&(1<<d)){ctx.beginPath();ctx.moveTo(...lines[d].slice(0,2));ctx.lineTo(...lines[d].slice(2));ctx.stroke();}}
+ }
+ if(document.getElementById('path').checked&&data.path.length){ctx.strokeStyle='#f9e68f';ctx.lineWidth=3;ctx.beginPath();data.path.forEach(([x,y],i)=>i?ctx.lineTo(x*size+10,y*size+10):ctx.moveTo(x*size+10,y*size+10));ctx.stroke();for(const [i,p] of [data.path[0],data.path.at(-1)].entries()){ctx.fillStyle=i?'#ffde39':'#fff';ctx.fillRect(p[0]*size+6,p[1]*size+6,8,8);}}
+}
+for(const id of ['edges','learned','path'])document.getElementById(id).addEventListener('change',draw);
+canvas.addEventListener('mousemove',e=>{const r=canvas.getBoundingClientRect(),x=Math.floor((e.clientX-r.left)*data.Width/r.width),y=Math.floor((e.clientY-r.top)*data.Height/r.height),c=data.cells[y*data.Width+x];if(!c)return;document.getElementById('details').textContent=`(${x}, ${y}) · Type ${c.type} · ${c.walk?'walkable':'blocked'} · Resource ${c.resource??'none'} · Portal ${c.portal??'none'} · ${c.learned?'observed loss of pursuit':'pursuit unknown'}`;});draw();
+</script></html>

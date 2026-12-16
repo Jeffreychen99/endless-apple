@@ -1,0 +1,42 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OfficialAssetsRoot Condition="'$(OfficialAssetsRoot)' == ''">$(MSBuildThisFileDirectory)../../../.local/official-0459</OfficialAssetsRoot>
+    <TargetFramework>net10.0-maccatalyst</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <SupportedOSPlatformVersion>17.0</SupportedOSPlatformVersion>
+    <ApplicationId>dev.endlessapple.client</ApplicationId>
+    <ApplicationTitle>Endless Apple</ApplicationTitle>
+    <ApplicationVersion>1</ApplicationVersion>
+    <ApplicationDisplayVersion>0.1.0</ApplicationDisplayVersion>
+    <EnableCodeSigning>false</EnableCodeSigning>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx001.egf" Link="WorldAssets/gfx/gfx001.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx032.egf" Link="WorldAssets/gfx/gfx032.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/weather/*.wav" Link="WorldAssets/sfx/weather/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/fstep/*.wav" Link="WorldAssets/sfx/fstep/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/loops/*.wav" Link="WorldAssets/sfx/loops/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/data/dat001.eds" Link="WorldAssets/data/data/dat001.eds" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/data/dat003.eds;$(OfficialAssetsRoot)/data/data/dat004.eds;$(OfficialAssetsRoot)/data/data/dat005.eds;$(OfficialAssetsRoot)/data/data/dat007.eds"
+                    Link="WorldAssets/data/data/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/help/*.ehf" Link="WorldAssets/data/help/%(Filename)%(Extension)" />
+  </ItemGroup>
+  <Target Name="PrepareOfficialDesktopShaders" BeforeTargets="_CollectBundleResources">
+    <PropertyGroup><DesktopShaderDirectory>$(IntermediateOutputPath)desktop-shaders</DesktopShaderDirectory></PropertyGroup>
+    <Exec Command="python3 &quot;$(MSBuildThisFileDirectory)../../scripts/extract-desktop-shaders.py&quot; --executable &quot;$(OfficialAssetsRoot)/Endless.exe&quot; --output-dir &quot;$(DesktopShaderDirectory)&quot;" />
+    <ItemGroup>
+      <BundleResource Include="$(DesktopShaderDirectory)/recharged-shaders.bin" Link="WorldAssets/data/meta/recharged-shaders.bin" />
+      <BundleResource Include="$(DesktopShaderDirectory)/recharged-beams.bin" Link="WorldAssets/data/meta/recharged-beams.bin" />
+      <BundleResource Include="$(DesktopShaderDirectory)/recharged-columns.bin" Link="WorldAssets/data/meta/recharged-columns.bin" />
+    </ItemGroup>
+  </Target>
+  <!-- Offline UIKit diagnostics exercise the actual phone forms without a simulator. -->
+  <ItemGroup Condition="'$(Configuration)' == 'Debug'">
+    <Compile Include="../iphone/presentation/PhoneServiceForm.cs;../iphone/presentation/PhoneConvenience.cs;../iphone/presentation/PhoneConfirmation.cs;../iphone/presentation/PhoneNpcServices.cs;../iphone/presentation/PhoneCharacterDesigner.cs;../iphone/presentation/AuctionMarketView.cs" Link="Diagnostics/Phone/%(Filename)%(Extension)" />
+  </ItemGroup>
+  <Import Project="../presentation/SharedPresentation.projitems" />
+  <Import Project="../host/SharedHost.projitems" />
+  <Import Project="../resources/SharedClientResources.props" />
+</Project>

@@ -1,0 +1,10 @@
+Create a font source atlas matching the attached G3 refined button lettering. ONLY black solid glyph silhouettes on pure white, no wood, no outlines, no shadows, no labels or grid lines. 8 columns by 8 rows uniformly spaced cells, one glyph centered per cell with generous separation. Exact rows:
+ABCDEFGH
+IJKLMNOP
+QRSTUVWX
+YZabcdef
+ghijklmn
+opqrstuv
+wxyz0123
+456789!?
+Copy the cream inner shapes of the reference lettering, translating cream to black. Full soft hand-painted thick strokes with forward lean, pinched joins, smaller counters but still open, slightly narrow proportions, slight intentional irregularities within steady rhythm. Capital L MUST be the compact softly curved L shown in Login and Loadouts, with rounded top and short rounded foot, NO loop, NO swash, no geometric right-angle block. Lowercase l MUST have tall narrow script loop as in Paperdoll. Lowercase height approximately 75% of cap height, ascenders nearly cap height, descenders below baseline. Match shapes of D C A V P from reference, don't invent ornate flourishes. All other letters feel from exactly the same font. Keep subtle fine bitmap stepping on contours (not coarse pixel art); opaque smooth filled interiors. Leave clear white separation between every letter including touching/overlapping descenders. Atlas output portrait or square with equal cells.

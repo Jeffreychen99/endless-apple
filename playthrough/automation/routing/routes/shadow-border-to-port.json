@@ -1,0 +1,1 @@
+{"op":"route","steps":[{"op":"walk","mapId":362,"x":18,"y":62,"arrivalMap":361},{"op":"walk","mapId":361,"x":51,"y":99,"arrivalMap":360},{"op":"walk","mapId":360,"x":28,"y":70,"arrivalMap":360}]}

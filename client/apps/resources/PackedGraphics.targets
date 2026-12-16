@@ -1,0 +1,22 @@
+<Project>
+  <!-- Resolve original resources first; replace only EGF transport files. Link
+       names remain identical, and no source/proprietary archive is rewritten. -->
+  <Target Name="PackIPhoneGraphics" BeforeTargets="_CollectBundleResources" Condition="'$(DesignTimeBuild)' != 'true'">
+    <PropertyGroup>
+      <_PackedGraphicsRoot>$(MSBuildProjectDirectory)/../../../.local/packed-iphone-assets/</_PackedGraphicsRoot>
+      <_PackedGraphicsManifest>$(IntermediateOutputPath)iphone-graphics.txt</_PackedGraphicsManifest>
+    </PropertyGroup>
+    <ItemGroup>
+      <_GraphicsToPack Include="@(BundleResource)" Condition="'%(BundleResource.Extension)' == '.egf'">
+        <PackedPath>$(_PackedGraphicsRoot)%(BundleResource.Link)</PackedPath>
+      </_GraphicsToPack>
+    </ItemGroup>
+    <MakeDir Directories="$(IntermediateOutputPath)" />
+    <WriteLinesToFile File="$(_PackedGraphicsManifest)" Lines="@(_GraphicsToPack->'%(FullPath)&#x9;%(PackedPath)')" Overwrite="true" WriteOnlyWhenDifferent="true" />
+    <Exec Command="python3 &quot;$(MSBuildProjectDirectory)/../../scripts/pack-iphone-graphics.py&quot; &quot;$(_PackedGraphicsManifest)&quot;" />
+    <ItemGroup>
+      <BundleResource Remove="@(_GraphicsToPack)" />
+      <BundleResource Include="@(_GraphicsToPack->'%(PackedPath)')" />
+    </ItemGroup>
+  </Target>
+</Project>

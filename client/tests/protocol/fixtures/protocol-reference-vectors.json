@@ -1,0 +1,273 @@
+{
+  "schemaVersion": 2,
+  "sourceCommit": "5a92bb46f5a0ef512a93964c73ae445c5823a4b4",
+  "numbers": [
+    {
+      "width": 1,
+      "value": 0,
+      "hex": "01"
+    },
+    {
+      "width": 1,
+      "value": 1,
+      "hex": "02"
+    },
+    {
+      "width": 1,
+      "value": 2,
+      "hex": "03"
+    },
+    {
+      "width": 1,
+      "value": 251,
+      "hex": "fc"
+    },
+    {
+      "width": 1,
+      "value": 252,
+      "hex": "fd"
+    },
+    {
+      "width": 2,
+      "value": 0,
+      "hex": "01fe"
+    },
+    {
+      "width": 2,
+      "value": 1,
+      "hex": "02fe"
+    },
+    {
+      "width": 2,
+      "value": 2,
+      "hex": "03fe"
+    },
+    {
+      "width": 2,
+      "value": 251,
+      "hex": "fcfe"
+    },
+    {
+      "width": 2,
+      "value": 252,
+      "hex": "fdfe"
+    },
+    {
+      "width": 2,
+      "value": 253,
+      "hex": "0102"
+    },
+    {
+      "width": 2,
+      "value": 254,
+      "hex": "0202"
+    },
+    {
+      "width": 2,
+      "value": 64008,
+      "hex": "fdfd"
+    },
+    {
+      "width": 3,
+      "value": 0,
+      "hex": "01fefe"
+    },
+    {
+      "width": 3,
+      "value": 1,
+      "hex": "02fefe"
+    },
+    {
+      "width": 3,
+      "value": 2,
+      "hex": "03fefe"
+    },
+    {
+      "width": 3,
+      "value": 251,
+      "hex": "fcfefe"
+    },
+    {
+      "width": 3,
+      "value": 252,
+      "hex": "fdfefe"
+    },
+    {
+      "width": 3,
+      "value": 253,
+      "hex": "0102fe"
+    },
+    {
+      "width": 3,
+      "value": 254,
+      "hex": "0202fe"
+    },
+    {
+      "width": 3,
+      "value": 64008,
+      "hex": "fdfdfe"
+    },
+    {
+      "width": 3,
+      "value": 64009,
+      "hex": "010102"
+    },
+    {
+      "width": 3,
+      "value": 16194276,
+      "hex": "fdfdfd"
+    },
+    {
+      "width": 4,
+      "value": 0,
+      "hex": "01fefefe"
+    },
+    {
+      "width": 4,
+      "value": 1,
+      "hex": "02fefefe"
+    },
+    {
+      "width": 4,
+      "value": 2,
+      "hex": "03fefefe"
+    },
+    {
+      "width": 4,
+      "value": 251,
+      "hex": "fcfefefe"
+    },
+    {
+      "width": 4,
+      "value": 252,
+      "hex": "fdfefefe"
+    },
+    {
+      "width": 4,
+      "value": 253,
+      "hex": "0102fefe"
+    },
+    {
+      "width": 4,
+      "value": 254,
+      "hex": "0202fefe"
+    },
+    {
+      "width": 4,
+      "value": 64008,
+      "hex": "fdfdfefe"
+    },
+    {
+      "width": 4,
+      "value": 64009,
+      "hex": "010102fe"
+    },
+    {
+      "width": 4,
+      "value": 16194276,
+      "hex": "fdfdfdfe"
+    },
+    {
+      "width": 4,
+      "value": 16194277,
+      "hex": "01010102"
+    },
+    {
+      "width": 4,
+      "value": 2147483647,
+      "hex": "a7b59a85"
+    }
+  ],
+  "latin1": [
+    {
+      "hex": "",
+      "encodedHex": "",
+      "decodedHex": "",
+      "upstreamText": "",
+      "currentText": ""
+    },
+    {
+      "hex": "20414220",
+      "encodedHex": "205d3020",
+      "decodedHex": "20414220",
+      "upstreamText": " AB ",
+      "currentText": " AB "
+    },
+    {
+      "hex": "410042",
+      "encodedHex": "2f0030",
+      "decodedHex": "410042",
+      "upstreamText": "A\u0000B",
+      "currentText": "A\u0000B"
+    },
+    {
+      "hex": "808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+      "encodedHex": "fffefdfcfbfaf9f8f7f6f5f4f3f2f1f0efeeedecebeae9e8e7e6e5e4e3e2e1e0dfdedddcdbdad9d8d7d6d5d4d3d2d1d0cfcecdcccbcac9c8c7c6c5c4c3c2c1c0bfbebdbcbbbab9b8b7b6b5b4b3b2b1b0afaeadacabaaa9a8a7a6a5a4a3a2a1a09f9e9d9c9b9a999897969594939291908f8e8d8c8b8a89888786858483828180",
+      "decodedHex": "808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+      "upstreamText": "\u20ac\ufffd\u201a\u0192\u201e\u2026\u2020\u2021\u02c6\u2030\u0160\u2039\u0152\ufffd\u017d\ufffd\ufffd\u2018\u2019\u201c\u201d\u2022\u2013\u2014\u02dc\u2122\u0161\u203a\u0153\ufffd\u017e\u0178\u00a0\u00a1\u00a2\u00a3\u00a4\u00a5\u00a6\u00a7\u00a8\u00a9\u00aa\u00ab\u00ac\u00ad\u00ae\u00af\u00b0\u00b1\u00b2\u00b3\u00b4\u00b5\u00b6\u00b7\u00b8\u00b9\u00ba\u00bb\u00bc\u00bd\u00be\u00bf\u00c0\u00c1\u00c2\u00c3\u00c4\u00c5\u00c6\u00c7\u00c8\u00c9\u00ca\u00cb\u00cc\u00cd\u00ce\u00cf\u00d0\u00d1\u00d2\u00d3\u00d4\u00d5\u00d6\u00d7\u00d8\u00d9\u00da\u00db\u00dc\u00dd\u00de\u00df\u00e0\u00e1\u00e2\u00e3\u00e4\u00e5\u00e6\u00e7\u00e8\u00e9\u00ea\u00eb\u00ec\u00ed\u00ee\u00ef\u00f0\u00f1\u00f2\u00f3\u00f4\u00f5\u00f6\u00f7\u00f8\u00f9\u00fa\u00fb\u00fc\u00fd\u00fe\u00ff",
+      "currentText": "\u0080\u0081\u0082\u0083\u0084\u0085\u0086\u0087\u0088\u0089\u008a\u008b\u008c\u008d\u008e\u008f\u0090\u0091\u0092\u0093\u0094\u0095\u0096\u0097\u0098\u0099\u009a\u009b\u009c\u009d\u009e\u009f\u00a0\u00a1\u00a2\u00a3\u00a4\u00a5\u00a6\u00a7\u00a8\u00a9\u00aa\u00ab\u00ac\u00ad\u00ae\u00af\u00b0\u00b1\u00b2\u00b3\u00b4\u00b5\u00b6\u00b7\u00b8\u00b9\u00ba\u00bb\u00bc\u00bd\u00be\u00bf\u00c0\u00c1\u00c2\u00c3\u00c4\u00c5\u00c6\u00c7\u00c8\u00c9\u00ca\u00cb\u00cc\u00cd\u00ce\u00cf\u00d0\u00d1\u00d2\u00d3\u00d4\u00d5\u00d6\u00d7\u00d8\u00d9\u00da\u00db\u00dc\u00dd\u00de\u00df\u00e0\u00e1\u00e2\u00e3\u00e4\u00e5\u00e6\u00e7\u00e8\u00e9\u00ea\u00eb\u00ec\u00ed\u00ee\u00ef\u00f0\u00f1\u00f2\u00f3\u00f4\u00f5\u00f6\u00f7\u00f8\u00f9\u00fa\u00fb\u00fc\u00fd\u00fe\u00ff"
+    },
+    {
+      "hex": "096c696e650d0a",
+      "encodedHex": "0a0d6831643309",
+      "decodedHex": "096c696e650d0a",
+      "upstreamText": "\tline\r\n",
+      "currentText": "\tline\r\n"
+    },
+    {
+      "hex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d7e7f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+      "encodedHex": "fffefdfcfbfaf9f8f7f6f5f4f3f2f1f0efeeedecebeae9e8e7e6e5e4e3e2e1e0dfdedddcdbdad9d8d7d6d5d4d3d2d1d0cfcecdcccbcac9c8c7c6c5c4c3c2c1c0bfbebdbcbbbab9b8b7b6b5b4b3b2b1b0afaeadacabaaa9a8a7a6a5a4a3a2a1a09f9e9d9c9b9a999897969594939291908f8e8d8c8b8a898887868584838281807f215023522554275629582b5a2d5c2f5e316033623564376639683b6a3d6c3f6e417043724574477649784b7a4d7c4f22512453265528572a592c5b2e5d305f32613463366538673a693c6b3e6d406f42714473467548774a794c7b4e7d21201f1e1d1c1b1a191817161514131211100f0e0d0c0b0a09080706050403020100",
+      "decodedHex": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f606162636465666768696a6b6c6d6e6f707172737475767778797a7b7c7d217f808182838485868788898a8b8c8d8e8f909192939495969798999a9b9c9d9e9fa0a1a2a3a4a5a6a7a8a9aaabacadaeafb0b1b2b3b4b5b6b7b8b9babbbcbdbebfc0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedfe0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+      "upstreamText": "\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\u007f\u20ac\ufffd\u201a\u0192\u201e\u2026\u2020\u2021\u02c6\u2030\u0160\u2039\u0152\ufffd\u017d\ufffd\ufffd\u2018\u2019\u201c\u201d\u2022\u2013\u2014\u02dc\u2122\u0161\u203a\u0153\ufffd\u017e\u0178\u00a0\u00a1\u00a2\u00a3\u00a4\u00a5\u00a6\u00a7\u00a8\u00a9\u00aa\u00ab\u00ac\u00ad\u00ae\u00af\u00b0\u00b1\u00b2\u00b3\u00b4\u00b5\u00b6\u00b7\u00b8\u00b9\u00ba\u00bb\u00bc\u00bd\u00be\u00bf\u00c0\u00c1\u00c2\u00c3\u00c4\u00c5\u00c6\u00c7\u00c8\u00c9\u00ca\u00cb\u00cc\u00cd\u00ce\u00cf\u00d0\u00d1\u00d2\u00d3\u00d4\u00d5\u00d6\u00d7\u00d8\u00d9\u00da\u00db\u00dc\u00dd\u00de\u00df\u00e0\u00e1\u00e2\u00e3\u00e4\u00e5\u00e6\u00e7\u00e8\u00e9\u00ea\u00eb\u00ec\u00ed\u00ee\u00ef\u00f0\u00f1\u00f2\u00f3\u00f4\u00f5\u00f6\u00f7\u00f8\u00f9\u00fa\u00fb\u00fc\u00fd\u00fe\u00ff",
+      "currentText": "\u0000\u0001\u0002\u0003\u0004\u0005\u0006\u0007\b\t\n\u000b\f\r\u000e\u000f\u0010\u0011\u0012\u0013\u0014\u0015\u0016\u0017\u0018\u0019\u001a\u001b\u001c\u001d\u001e\u001f !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~\u007f\u0080\u0081\u0082\u0083\u0084\u0085\u0086\u0087\u0088\u0089\u008a\u008b\u008c\u008d\u008e\u008f\u0090\u0091\u0092\u0093\u0094\u0095\u0096\u0097\u0098\u0099\u009a\u009b\u009c\u009d\u009e\u009f\u00a0\u00a1\u00a2\u00a3\u00a4\u00a5\u00a6\u00a7\u00a8\u00a9\u00aa\u00ab\u00ac\u00ad\u00ae\u00af\u00b0\u00b1\u00b2\u00b3\u00b4\u00b5\u00b6\u00b7\u00b8\u00b9\u00ba\u00bb\u00bc\u00bd\u00be\u00bf\u00c0\u00c1\u00c2\u00c3\u00c4\u00c5\u00c6\u00c7\u00c8\u00c9\u00ca\u00cb\u00cc\u00cd\u00ce\u00cf\u00d0\u00d1\u00d2\u00d3\u00d4\u00d5\u00d6\u00d7\u00d8\u00d9\u00da\u00db\u00dc\u00dd\u00de\u00df\u00e0\u00e1\u00e2\u00e3\u00e4\u00e5\u00e6\u00e7\u00e8\u00e9\u00ea\u00eb\u00ec\u00ed\u00ee\u00ef\u00f0\u00f1\u00f2\u00f3\u00f4\u00f5\u00f6\u00f7\u00f8\u00f9\u00fa\u00fb\u00fc\u00fd\u00fe\u00ff"
+    }
+  ],
+  "malformed": [
+    {
+      "hex": "00",
+      "upstreamValue": -1,
+      "strictReject": true
+    },
+    {
+      "hex": "ff",
+      "upstreamValue": 254,
+      "strictReject": true
+    },
+    {
+      "hex": "02fe02",
+      "upstreamValue": 1,
+      "strictReject": true
+    },
+    {
+      "hex": "fdfdfdfd",
+      "upstreamValue": 4097152080,
+      "strictReject": true
+    }
+  ],
+  "classicEdf": [
+    {
+      "hex": "",
+      "encodedHex": ""
+    },
+    {
+      "hex": "20414220",
+      "encodedHex": "20204142"
+    },
+    {
+      "hex": "a0636166e920",
+      "encodedHex": "a02063e96166"
+    },
+    {
+      "hex": "31323334353637",
+      "encodedHex": "31373236333534"
+    },
+    {
+      "hex": "070e415a",
+      "encodedHex": "0e5a0741"
+    }
+  ],
+  "classicWhitespace": {
+    "encodedHex": "20204142",
+    "decodedHex": "20414220"
+  }
+}

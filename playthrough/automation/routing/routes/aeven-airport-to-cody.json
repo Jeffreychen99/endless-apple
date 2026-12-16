@@ -1,0 +1,1 @@
+{"op":"route","steps":[{"op":"ferry","mapId":22,"npc":2,"name":"Snowlandia Airdock","arrivalMap":121},{"op":"walk","mapId":121,"x":14,"y":15,"arrivalMap":250},{"op":"walk","mapId":250,"x":24,"y":40,"arrivalMap":251},{"op":"walk","mapId":251,"x":68,"y":33,"arrivalMap":264},{"op":"walk","mapId":264,"x":6,"y":10,"arrivalMap":264}]}

@@ -1,0 +1,90 @@
+<Project>
+  <ItemGroup>
+
+    <BundleResource Include="$(MSBuildThisFileDirectory)Fonts/EOHandPaintedPixel.ttf" Link="Fonts/EOHandPaintedPixel.ttf" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)Fonts/HandPainted/OFL.txt" Link="Fonts/HandPainted-OFL.txt" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)Fonts/HandPainted/PROVENANCE.txt" Link="Fonts/HandPainted-PROVENANCE.txt" />
+    <PartialAppManifest Include="$(DistributionMetadataFile)" Condition="'$(DistributionMetadataFile)' != ''" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)PrivacyInfo.xcprivacy" LogicalName="PrivacyInfo.xcprivacy" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)../../../licenses/LICENSE" LogicalName="Acknowledgments/EndlessClient-MIT.txt" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)../../../licenses/third-party/eo-protocol-MIT.txt" LogicalName="Acknowledgments/eo-protocol-MIT.txt" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)Assets/Audio/GeneralUser-GS.sf2" Link="Assets/Audio/GeneralUser-GS.sf2" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)Assets/Audio/GeneralUser-GS-LICENSE.txt" Link="Assets/Audio/GeneralUser-GS-LICENSE.txt" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)Assets/attack-sword-crop.png" Link="Assets/attack-sword-crop.png" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)Assets/sword-footer-stone.png" Link="Assets/sword-footer-stone.png" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)Assets/paperdoll-lettering-refined.png" Link="Assets/paperdoll-lettering-refined.png" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)Assets/check-connection-lettering.png" Link="Assets/check-connection-lettering.png" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)../../../.local/ui-fonts/EODesktopPixel.ttf" Link="Fonts/EODesktopPixel.ttf" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)../../../.local/ui-fonts/CarterOne.ttf" Link="Fonts/CarterOne.ttf" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)../../../.local/ui-fonts/CarterOne-OFL.txt" Link="Fonts/CarterOne-OFL.txt" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)Fonts/HandPainted/OFL.txt" Link="Fonts/HandPainted-OFL.txt" />
+    <BundleResource Include="$(MSBuildThisFileDirectory)Fonts/HandPainted/PROVENANCE.txt" Link="Fonts/HandPainted-PROVENANCE.txt" />
+    <PartialAppManifest Include="$(MSBuildThisFileDirectory)Fonts.plist" />
+    <BundleResource Condition="'$(TargetFramework)' != 'net10.0-maccatalyst'" Include="$(MSBuildThisFileDirectory)../../../.local/packages/endlessclient.binaries/1.4.0.2/build/net462/client/gfx/gfx001.egf" Link="WorldAssets/classic/gfx001.egf" />
+    <BundleResource Condition="'$(TargetFramework)' != 'net10.0-maccatalyst'" Include="$(MSBuildThisFileDirectory)../../../.local/packages/endlessclient.binaries/1.4.0.2/build/net462/client/gfx/gfx002.egf" Link="WorldAssets/classic/gfx002.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/pub/dat_res*.epf" Link="WorldAssets/data/pub/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/pub/dat_items*.epf" Link="WorldAssets/data/pub/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/pub/dat_quest*.epf" Link="WorldAssets/data/pub/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/pub/dat_skills*.epf" Link="WorldAssets/data/pub/%(Filename)%(Extension)" />
+    <BundleResource Condition="'$(TargetFramework)' == 'net10.0-maccatalyst'" Include="$(OfficialAssetsRoot)/data/pub/dat_exps001.epf" Link="WorldAssets/data/pub/dat_exps001.epf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/pub/dat_maps*.epf" Link="WorldAssets/data/pub/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/pub/dat_class*.epf" Link="WorldAssets/data/pub/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/pub/dat_npcs*.epf" Link="WorldAssets/data/pub/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/pub/dat_itbun*.epf" Link="WorldAssets/data/pub/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx024.egf" Link="WorldAssets/gfx/gfx024.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx006.egf" Link="WorldAssets/gfx/gfx006.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx002.egf" Link="WorldAssets/gfx/gfx002.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx001.egf" Link="WorldAssets/gfx/gfx001.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx003.egf" Link="WorldAssets/gfx/gfx003.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/scene/*.ess" Link="WorldAssets/data/scene/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/custom/*.wav" Link="WorldAssets/sfx/custom/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/meta/mdat_npcs001.epf" Link="WorldAssets/data/meta/mdat_npcs001.epf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/meta/mdat_mounts001.epf" Link="WorldAssets/data/meta/mdat_mounts001.epf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/meta/mdat_effects001.epf" Link="WorldAssets/data/meta/mdat_effects001.epf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx028.egf" Link="WorldAssets/gfx/gfx028.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx029.egf" Link="WorldAssets/gfx/gfx029.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx027.egf" Link="WorldAssets/gfx/gfx027.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/effect/*.wav" Link="WorldAssets/sfx/effect/%(Filename)%(Extension)" />
+    <BundleResource Condition="'$(TargetFramework)' == 'net10.0-maccatalyst'" Include="$(OfficialAssetsRoot)/mfx/jbox/*.mid" Link="WorldAssets/mfx/jbox/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/mfx/client/*.mid" Link="WorldAssets/mfx/client/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/attack/*.wav" Link="WorldAssets/sfx/attack/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/died/*.wav" Link="WorldAssets/sfx/died/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/walk/*.wav" Link="WorldAssets/sfx/walk/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/npc/*.wav" Link="WorldAssets/sfx/npc/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/voice/*.wav" Link="WorldAssets/sfx/voice/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/instr/*.wav" Link="WorldAssets/sfx/instr/%(Filename)%(Extension)" Condition="'$(TargetFramework)' == 'net10.0-maccatalyst'" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/ctrl/*.wav" Link="WorldAssets/sfx/ctrl/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/switch/*.wav" Link="WorldAssets/sfx/switch/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/sfx/client/*.wav" Link="WorldAssets/sfx/client/%(Filename)%(Extension)" />
+    <BundleResource Condition="'$(TargetFramework)' == 'net10.0-maccatalyst'" Include="$(OfficialAssetsRoot)/data/txt/guide.txt" Link="WorldAssets/data/txt/guide.txt" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/data/dat002.eds" Link="WorldAssets/data/data/dat002.eds" />
+    <BundleResource Include="$(OfficialAssetsRoot)/data/maps/*.emf" Link="WorldAssets/data/maps/%(Filename)%(Extension)" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx004.egf" Link="WorldAssets/gfx/gfx004.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx005.egf" Link="WorldAssets/gfx/gfx005.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx007.egf" Link="WorldAssets/gfx/gfx007.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx008.egf" Link="WorldAssets/gfx/gfx008.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx009.egf" Link="WorldAssets/gfx/gfx009.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx010.egf" Link="WorldAssets/gfx/gfx010.egf" />
+    <BundleResource Condition="'$(TargetFramework)' == 'net10.0-maccatalyst'" Include="$(OfficialAssetsRoot)/gfx/gfx031.egf" Link="WorldAssets/gfx/gfx031.egf" />
+    <BundleResource Condition="'$(TargetFramework)' == 'net10.0-maccatalyst'" Include="$(OfficialAssetsRoot)/gfx/gfx034.egf" Link="WorldAssets/gfx/gfx034.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx030.egf" Link="WorldAssets/gfx/gfx030.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx026.egf" Link="WorldAssets/gfx/gfx026.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx025.egf" Link="WorldAssets/gfx/gfx025.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx011.egf" Link="WorldAssets/gfx/gfx011.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx012.egf" Link="WorldAssets/gfx/gfx012.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx013.egf" Link="WorldAssets/gfx/gfx013.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx014.egf" Link="WorldAssets/gfx/gfx014.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx015.egf" Link="WorldAssets/gfx/gfx015.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx016.egf" Link="WorldAssets/gfx/gfx016.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx017.egf" Link="WorldAssets/gfx/gfx017.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx018.egf" Link="WorldAssets/gfx/gfx018.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx019.egf" Link="WorldAssets/gfx/gfx019.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx020.egf" Link="WorldAssets/gfx/gfx020.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx021.egf" Link="WorldAssets/gfx/gfx021.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx022.egf" Link="WorldAssets/gfx/gfx022.egf" />
+    <BundleResource Include="$(OfficialAssetsRoot)/gfx/gfx023.egf" Link="WorldAssets/gfx/gfx023.egf" />
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../../engine/protocol/Endless.Protocol.csproj" />
+    <ProjectReference Include="$(MSBuildThisFileDirectory)../../engine/world/Endless.World.csproj" />
+  </ItemGroup>
+  <Import Project="$(MSBuildThisFileDirectory)PackedGraphics.targets" />
+</Project>

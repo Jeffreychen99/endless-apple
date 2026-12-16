@@ -1,0 +1,14 @@
+Tool: built-in image_gen. Source for the custom font compiler, based on approved D6A. Client font is compiled deterministically from the resulting atlas, not generated at runtime.
+
+Production font source asset, based on the attached approved D6A hand-painted game button lettering. Generate a MONOCHROME GLYPH ATLAS, not a mockup. White background (#FFFFFF), solid pure black glyph silhouettes (#000000), NO outlines, NO shadows, NO wood, NO colors, NO labels or decoration. Match the reference's heavy compact slightly right-leaning hand-drawn brush lettering, restrained simple capitals, small irregularities, no swashes, rounded thick strokes; the silhouettes must be suitable for making a real reusable font. Include letter counters as white holes. Individual letters separated, not connected to adjacent cells.
+
+CRITICAL layout: exact square image, an invisible uniform 8 COLUMN by 8 ROW GRID, 64 equally sized cells filling the entire image, NO border or outer margins. Each glyph centered horizontally inside its own cell with generous padding. On every row the glyph baseline is at 75 percent of cell height. Capital and ascender height about 55 percent of cell height; lowercase x-height about 42 percent. Lowercase g,j,p,q,y descend to 88 percent. All letters must fit within their cells. No grid lines. Exactly ONE glyph per cell. Fill cells left to right with these EXACT ROWS:
+Row 1: A B C D E F G H
+Row 2: I J K L M N O P
+Row 3: Q R S T U V W X
+Row 4: Y Z a b c d e f
+Row 5: g h i j k l m n
+Row 6: o p q r s t u v
+Row 7: w x y z 0 1 2 3
+Row 8: 4 5 6 7 8 9 ! ?
+Use the original-case Latin characters exactly. Lowercase i and j must have separate visible black dots. No missing or doubled glyphs. Render clean simple high-contrast silhouettes; preserve the approved thick letterform character. No antialias textures or distress; we will control the final subtle bitmap grid programmatically.

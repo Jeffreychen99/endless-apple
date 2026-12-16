@@ -1,0 +1,2 @@
+git config core.hooksPath .githooks
+git config privacy.publicRoot "$(git rev-list --max-parents=0 HEAD)"

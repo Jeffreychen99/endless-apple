@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "projects": [
+    {
+      "name": "eolib-dotnet",
+      "url": "https://github.com/ethanmoffat/eolib-dotnet",
+      "commit": "d7988f07a60d9ba3bde76adfedc1ee0b82db2147",
+      "license": "MIT",
+      "licenseFile": null,
+      "files": {
+        "Moffat.EndlessOnline.SDK/Data/NumberEncoder.cs": "43f0cfaca5a5c2227c80b50bf40c722ab5800c3900119220fa3009c250d022db",
+        "Moffat.EndlessOnline.SDK/Data/EoReader.cs": "e65e7a4c12cc7ac4ea696232e777f633136275f28e332da2646b6e6c1373646d",
+        "Moffat.EndlessOnline.SDK/Moffat.EndlessOnline.SDK.csproj": "e342afcf7cefe4006ae419ae4b05d9c80c00e128b2989bd72c7fbc53dd664b5b",
+        "Moffat.EndlessOnline.SDK/Data/EoNumericLimits.cs": "5b7d3445455ff7fab6fd7dbd8924afd3a7c88a6607703108596a366d608f7af6"
+      },
+      "licenseEvidence": "Moffat.EndlessOnline.SDK/Moffat.EndlessOnline.SDK.csproj"
+    },
+    {
+      "name": "eolib-python",
+      "url": "https://github.com/cirras/eolib-python",
+      "commit": "5a92bb46f5a0ef512a93964c73ae445c5823a4b4",
+      "license": "MIT",
+      "licenseFile": "LICENSE.txt",
+      "files": {
+        "src/eolib/data/number_encoding_utils.py": "315fa2ee938081256ab48c98c6e7d7cf1be98b7f60d34c145fc1de974b2ed435",
+        "src/eolib/data/eo_numeric_limits.py": "fef0fa9bbd99904f48f0e37ceb694823690981d4215ee3977aab8f4bd88ba09a",
+        "src/eolib/encrypt/encryption_utils.py": "042b9a9011cd965deaf5e088bfb801f61d138b6207c14be3c2d4f715a0440288",
+        "src/eolib/data/string_encoding_utils.py": "254120cdf41a511b4e875c715a7a3dcee47c0acf49fad777ed029f2e42b27efb",
+        "src/eolib/data/eo_reader.py": "8a47bb02233bf52536941a17994d7527d4ea502240c337847886847c51a7d1e6"
+      }
+    },
+    {
+      "name": "edf-file-decoder-py",
+      "url": "https://github.com/ExileStudios/edf-file-decoder-py",
+      "commit": "fcaff55896875188bfdf8c8c9793c924e12a0db0",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "files": {
+        "main.py": "759d168d3767d2e938abd7e3e5fcfa3bc585b77ec10a580796aa83fcb79f9882"
+      }
+    },
+    {
+      "name": "EndlessClient",
+      "url": "https://github.com/ethanmoffat/EndlessClient",
+      "commit": "9e4e3e76388adc9a6c1621c3debdf345b61a9920",
+      "license": "MIT",
+      "licenseFile": "LICENSE",
+      "files": {
+        "EndlessClient/HUD/Spells/SpellSlotDataRepository.cs": "f542e057f48df5f2f3c835d04312205e5432d4e4fdb602b695f3a797cc25e69b",
+        "EOLib/Domain/Pathing/AStarPathFinder.cs": "4e8f2b42d63fe8909b48b779de37e6551843f294960721aa9ae91f6bea59b0a8"
+      }
+    }
+  ]
+}

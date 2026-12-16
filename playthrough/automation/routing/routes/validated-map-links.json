@@ -1,0 +1,2657 @@
+{
+  "version": 1,
+  "evidence": "Directed walk transitions confirmed during Aeven bank travel and the Blobsie/Mamba comparison. No ferry, key or quest gate inferred. October16: Gardens\u2192Railroads\u2192North Entrance\u2192Aeven\u2192Outlet\u2192Hairsalon and return transitions confirmed live; Aeven restricted-arrival escape fixed in shared engine. Move clear of salon arrival before dialogue. October16: Railroads\u2192Farmlet\u2192Beach\u2192Entombment\u2192Catacombs and Entombment\u2192Beach\u2192Farmlet\u2192Railroads transitions confirmed live. Catacombs return was emergency-controlled; no reverse portal coordinate inferred. October19 Frog startup diagnosis: Gardens\u2192Aeven\u2192Port, ticketed SeaLiner101\u2192ship101, ship exit\u2192Moonmurks165, same-map outpost gate49,34, and165\u2192166 confirmed. Final approach from55,39 reached166 with3 HP loss;55,39 is the southern detour to avoid the observed mutation cluster at53,32. Boat Tickets required; the shared router now supports verified port-shop purchases for missing Boat Tickets. Ordinary detour from the gate to55,39 still needs a complete unattended itinerary check. October20: include previously observed Port Shop59 exit5,12 into Port19 before the existing Frog itinerary; ticket purchase and healing can leave the farmer in this shop. October23: AtlantisSubstation391(18,14)\u2192BigOcean392(3,52), clear to11,59; return392(2,52)\u2192391(17,14), clear7,12 verified fullHP. Arrival clearance is part of the itinerary. October23 current Aeven Halloween15 north entrance\u2192port verified fullHP; active map hash refreshed after live crossing. Added whole Josand/Scuba itineraries and composition into Atlantis; no arbitrary ship exits inferred. October23 offline map inspection: Neptune400(9,27)\u2192City394(37,52)\u2192Jellycave393(24,48)\u2192BigOcean392 are explicit type0 portals with no key/level/flags. Added directed return links and map signatures; live traversal and hazard coverage remain unverified. October24 SkyFox startup repaired: live Bank21\u2192Aeven15\u2192NorthEntrance14\u2192Airport22\u2192Airliner121\u2192SkywonderAirport151\u2192Skywonder152 fullHP500, one140Eon AirTicket purchased/consumed. Added directed inbound14\u219222 and complete airline itinerary preserving dynamic ship exit and arrival clearance. Port19(42,0)\u2192Aeven15 north return was previously confirmed during October24 inventory cleanup; retain it for inbound hunt composition. November1:0.4.59 local maps reparsed and hashes rebased; navigation changed on15,55,153,701 and must be treated as new offline geometry,not prior live evidence. Router still enforces actual current terrain/portals/access. Other matched maps retain identical navigation metadata. November6: Josand Crossroads288 server cache navigation metadata matches the approved data map exactly (dimensions, collision, portals and PvP); admitted the cache fingerprint to restore Atlantis return routing.",
+  "links": [
+    {
+      "op": "walk",
+      "mapId": 77,
+      "x": 26,
+      "y": 42,
+      "arrivalMap": 76
+    },
+    {
+      "op": "walk",
+      "mapId": 76,
+      "x": 51,
+      "y": 89,
+      "arrivalMap": 13
+    },
+    {
+      "op": "walk",
+      "mapId": 13,
+      "x": 35,
+      "y": 62,
+      "arrivalMap": 14
+    },
+    {
+      "op": "walk",
+      "mapId": 14,
+      "x": 0,
+      "y": 13,
+      "arrivalMap": 44
+    },
+    {
+      "op": "walk",
+      "mapId": 44,
+      "x": 39,
+      "y": 42,
+      "arrivalMap": 49
+    },
+    {
+      "op": "walk",
+      "mapId": 15,
+      "x": 38,
+      "y": 0,
+      "arrivalMap": 14
+    },
+    {
+      "op": "walk",
+      "mapId": 21,
+      "x": 15,
+      "y": 10,
+      "arrivalMap": 15
+    },
+    {
+      "op": "walk",
+      "mapId": 49,
+      "x": 18,
+      "y": 45,
+      "arrivalMap": 44
+    },
+    {
+      "op": "walk",
+      "mapId": 44,
+      "x": 47,
+      "y": 49,
+      "arrivalMap": 14
+    },
+    {
+      "op": "walk",
+      "mapId": 14,
+      "x": 21,
+      "y": 42,
+      "arrivalMap": 15
+    },
+    {
+      "op": "walk",
+      "mapId": 15,
+      "x": 86,
+      "y": 45,
+      "arrivalMap": 55
+    },
+    {
+      "op": "walk",
+      "mapId": 55,
+      "x": 7,
+      "y": 24,
+      "arrivalMap": 61
+    },
+    {
+      "op": "walk",
+      "mapId": 61,
+      "x": 11,
+      "y": 6,
+      "arrivalMap": 55
+    },
+    {
+      "op": "walk",
+      "mapId": 55,
+      "x": 0,
+      "y": 29,
+      "arrivalMap": 15
+    },
+    {
+      "op": "walk",
+      "mapId": 44,
+      "x": 32,
+      "y": 74,
+      "arrivalMap": 43
+    },
+    {
+      "op": "walk",
+      "mapId": 43,
+      "x": 24,
+      "y": 60,
+      "arrivalMap": 82
+    },
+    {
+      "op": "walk",
+      "mapId": 82,
+      "x": 0,
+      "y": 5,
+      "arrivalMap": 73
+    },
+    {
+      "op": "walk",
+      "mapId": 73,
+      "x": 22,
+      "y": 23,
+      "arrivalMap": 74
+    },
+    {
+      "op": "walk",
+      "mapId": 73,
+      "x": 53,
+      "y": 5,
+      "arrivalMap": 82
+    },
+    {
+      "op": "walk",
+      "mapId": 82,
+      "x": 10,
+      "y": 0,
+      "arrivalMap": 43
+    },
+    {
+      "op": "walk",
+      "mapId": 43,
+      "x": 24,
+      "y": 1,
+      "arrivalMap": 44
+    },
+    {
+      "op": "walk",
+      "mapId": 15,
+      "x": 42,
+      "y": 90,
+      "arrivalMap": 19
+    },
+    {
+      "op": "walk",
+      "mapId": 400,
+      "x": 9,
+      "y": 27,
+      "arrivalMap": 394
+    },
+    {
+      "op": "walk",
+      "mapId": 394,
+      "x": 37,
+      "y": 52,
+      "arrivalMap": 393
+    },
+    {
+      "op": "walk",
+      "mapId": 393,
+      "x": 24,
+      "y": 48,
+      "arrivalMap": 392
+    },
+    {
+      "op": "walk",
+      "mapId": 14,
+      "x": 13,
+      "y": 11,
+      "arrivalMap": 22
+    },
+    {
+      "op": "walk",
+      "mapId": 19,
+      "x": 42,
+      "y": 0,
+      "arrivalMap": 15
+    },
+    {
+      "op": "walk",
+      "mapId": 14,
+      "x": 20,
+      "y": 5,
+      "arrivalMap": 13,
+      "derivedArrival": [
+        35,
+        61
+      ],
+      "minimumLevel": 3,
+      "evidence": "Offline effective-map portal metadata: level3, no key/quest/flags. Character last confirmed level32; server enforces gate. Live traversal not re-tested October26."
+    }
+  ],
+  "mapFiles": {
+    ".local/official-0459/data/maps/00049.emf": "9a415ca5749d8536bf66238fcce9a11e5a85e51f9f520619b7a72bc50a30e9df",
+    ".local/official-0459/data/maps/00077.emf": "60f9cced7ef0750134db8a7203c100b4b19451a87ad0f33fc03fdc765fb00d79",
+    ".local/official-0459/data/maps/00076.emf": "8a7f6298fed2ad24b137086d911b60155946487b12dcdfcced11dd8487703eed",
+    ".local/official-0459/data/maps/00013.emf": "9e67c4677d198182246edd2ac620a70523818a7172679e5c27dff847d793ca3c",
+    ".local/official-0459/data/maps/00014.emf": "541e4f692e6d112b2fe9bcb8899ec4d9f386de7ba87e992ec8853bafa457ae2e",
+    ".local/official-0459/data/maps/00044.emf": "33d3355995aae46e28631f787c32e117a498634124bd33f55b3c2a91ed512d5d",
+    ".local/official-0459/data/maps/00015.emf": "b56a433f42556b0f12b44c25cf878def3b755fb130f3b61412576d969d9731eb",
+    ".local/official-0459/data/maps/00021.emf": "01b8a65ef3301970524552973baa222af64b044ba0ce81e5af0d00bbacd74631",
+    ".local/official-0459/data/maps/00055.emf": "6043cb5876e1427da3b73976fcbfc5ca3feec050eed8720d64656de10d1b5f1e",
+    ".local/official-0459/data/maps/00061.emf": "9795168105e700ecea0c031886c5df78391d3a836913c66c9caa4d90b4d6328b",
+    ".local/official-0459/data/maps/00043.emf": "ff0507e7af3684a5a0c58805cdd5718786368379af1ad02f39643a3e008ea560",
+    ".local/official-0459/data/maps/00082.emf": "48ebb467b48fcc6cd1cb6cfe1ef65af88eb021fa4d43793e9d205aff6f42329e",
+    ".local/official-0459/data/maps/00073.emf": "03b02b2c1851997db34f9a53df9d942012eb197ae11741a4132974425cf60d65",
+    ".local/official-0459/data/maps/00074.emf": "c306a8488c256779360bb1dce52f6d3134901c3d1483c988ffe15a90f44e251d",
+    ".local/official-0459/data/maps/00152.emf": "865c8e663035271a7d165739e228c09912eb9e977234b5123eaa35367886cd6c",
+    ".local/official-0459/data/maps/00151.emf": "b1bb56944a912ef6c7a3a2da4760e4a278dd32195b5a911dd61a27749f00fe79",
+    ".local/official-0459/data/maps/00122.emf": "a09c64ecd0b25f9779690497704a5eff80f2c17de8f38fb1abacf5302f51dc7d",
+    ".local/official-0459/data/maps/00022.emf": "70584d7daee537d286df3b0a37eb3159c53de11132c880bf2ad1e806febbb72e",
+    ".local/official-0459/data/maps/00019.emf": "55ee17f3c5d70a8a46fc412f50f3a28a619286791408b8111419c792f88fa250",
+    ".local/official-0459/data/maps/00101.emf": "22b1b0f2854d588401a8b888237086e4019847bfd54445e11f0fe4bb1c3d4fb1",
+    ".local/official-0459/data/maps/00165.emf": "c5285ad751ad7db120bed873570be86fe57660b5ad01feade6c3ba32d40cad5f",
+    ".local/official-0459/data/maps/00166.emf": "fc70ef09f4db4a987235ac1a1fe56578813bab12109110badd381d46382e5d3b",
+    ".local/official-0459/data/maps/00059.emf": "713fa52400f2b732c11bdd31d87977a465fe972cfb454ba80693e4e37d50876c",
+    ".local/official-0459/data/maps/00391.emf": "080a64af023a31e2bfc49eac77f7491a455c12c8f0d4f498e55c556858e38ed6",
+    ".local/official-0459/data/maps/00392.emf": "60161a40dc687c0fc2f44db7fc1c071b50aa6ca0e5f0b673a4d6ffe6222e3ec4",
+    ".local/official-0459/data/maps/00287.emf": "97e471bc64e1424d7e046d632fae4f7708e42132c1dd9645c41b3620eaeafaef",
+    ".local/official-0459/data/maps/00288.emf": "d225ab77c8187a5d726f0d4858b5c40a08d5b1606dc7ee93ca2fb33e7eb79c3a",
+    ".local/official-0459/data/maps/00289.emf": "c2165b5e48bbdc2f31d37f1421ccd93a4ddcc24fcd2f9bf450f2dd5130fcf86b",
+    ".local/official-0459/data/maps/00307.emf": "6d11f363638faeef7d7dae345bad2d70e7ecbf9e1485801b8b83563dfd497dae",
+    ".local/official-0459/data/maps/00400.emf": "306bf1d1b3dbe182734c820d28fe26d0499fc9e6fc85f4951d5e6a765d01549b",
+    ".local/official-0459/data/maps/00394.emf": "153abd654d70a9eb6698a1055c2d3c14933e975e4fe2fe46519e84815b151c1c",
+    ".local/official-0459/data/maps/00393.emf": "ae8e45dc568e216b7bcae6ec761fa5ed91b08309a023980af4be298b02bca6a1",
+    ".local/official-0459/data/maps/00121.emf": "e289e7f858538acda5005414cc43e2cb22a80adc06e082f4b56023e6b372619e",
+    ".local/official-0459/data/maps/00153.emf": "1630177ecc938478a2a1b7c2cb257d63a396f6335f44b97161ecb1ed2b0f7408",
+    ".local/official-0459/data/maps/00154.emf": "cd5144d958e76a672417221ee6f2671d6e7257cea584f9bd4f0ba954232bd3f1",
+    ".local/official-0459/data/maps/00384.emf": "2eaf78a9575fa69ce6638d108c24d08751c83b001113295264f9e4f83ad0ab3d",
+    ".local/official-0459/data/maps/00110.emf": "e392908bb95032d90e1789c7b4313e584ae2eee79cf866c669462ecff8d05467",
+    ".local/official-0459/data/maps/00104.emf": "8ff2b2e06da58498234afe278d9740d5342ee79b15f4bce1acd5c342c33ed9e3",
+    ".local/official-0459/data/maps/00361.emf": "8c09564d1057886a57423b943370659906cc805bfdc37c779ae7333a8ef8e1b1",
+    ".local/official-0459/data/maps/00362.emf": "3845c6a6c65d39deabc08ecc213205476ae6f2c633f62f75959aab0b6c983b9a",
+    ".local/official-0459/data/maps/00360.emf": "0e9c008ef056e5a18513c266492f19baa779e652e6db66ed812129221b264c60",
+    ".local/official-0459/data/maps/00112.emf": "db923ca4f639625135851f98e641659ccdb5700ea8e7bc694d7e2011772a3267",
+    ".local/official-0459/data/maps/00103.emf": "1e67e04d671a029db9a057cf003da53c17c57b41f173c44f4bf75799ab2c26d5",
+    ".local/official-0459/data/maps/00085.emf": "e4c297d031965fd025d501f17d3ccab992b1e675dc898941203b0259e4cfe0b5",
+    ".local/official-0459/data/maps/00102.emf": "5d83286364001f9ed9e369d80ebf6645d49248a981625d354f5162f506764d10",
+    ".local/official-0459/data/maps/00701.emf": "3ef193d20c670db2a6516260b770d75d373d1c343ff67a9ef2ca5455dc1ca398",
+    ".local/official-0459/data/maps/00144.emf": "a82241ad93c1ae25dd9d26ef03211d70e732da75a8a1f40b4085a4c4188766d9",
+    ".local/official-0459/data/maps/00175.emf": "3b3e641d5bdcde20bffa92968675338b58b9777ca548061b410cb86921b34ca4",
+    ".local/official-0459/data/maps/00105.emf": "98b6c6f9639e0f4acd617069e20eb16260b2cceddd61c4a3a25060481ddde4d1",
+    ".local/official-0459/data/maps/00236.emf": "cfb0370ccd9de136b4e1a588e0939de49c3f0ee25397a7047f1e2389a507e791",
+    ".local/official-0459/data/maps/00108.emf": "546aaafa2a93a0663d15521bbd479d94747a32c282df2b043fd521b20fea3f82",
+    ".local/official-0459/cache/maps/00015.emf": "5a0ee073ab4bdf44b3f39f0b3ee4ad4ae40f69c687837eae6224769468687674",
+    ".local/official-0459/data/maps/00250.emf": "bdb44dd6ed35c1a381f2b95be4f17c287a95ba0b6af64c4a83903dfda4a035b3",
+    ".local/official-0459/data/maps/00106.emf": "360eb475226f66caea8a1be5746a9c5730ba3e0c8aca65cc8536c7c194c7880a",
+    ".local/official-0459/data/maps/00270.emf": "7b217f1905a7583ddb66ebb293b466e67ee3c6c598261ebc785901caf01f3387",
+    ".local/official-0459/data/maps/00283.emf": "d16cfa03d719a41ecd50de103e7c8034c1411c17a70357fc214d4304b73e119f",
+    ".local/official-0461/data/maps/00015.emf": "cfce23f42cb79c2b3350552bee435070b66e6afd76643d68bc98fa8fc0b6f0d7",
+    ".local/official-0460/data/maps/00015.emf": "886d9502c6e9d52cd0a3178ba1271e1a6211183e6fc1028d5af989f3183044ef",
+    ".local/official-0460/data/maps/00063.emf": "a0e78920f1bc38e2f56321471e72783bea03d3a3cc97f5d58da542ec246277ee",
+    ".local/official-0460/data/maps/00064.emf": "0e4c117505941511b77526831824a661fbb6a745e7601224301aced22191e802",
+    ".local/official-0460/data/maps/01160.emf": "6c0a8e721fe001dbccd581ad1f2512443e72b54d11d5b949fb1979cebdc0ec96",
+    ".local/official-0460/data/maps/01170.emf": "fcde15757195bcf2ca8f72a45a573e1eafb9b5147ce392a67697cc8467d3f8ef"
+  },
+  "itineraries": [
+    {
+      "startMap": 152,
+      "destinationMap": 49,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 152,
+          "x": 27,
+          "y": 67,
+          "arrivalMap": 151
+        },
+        {
+          "op": "walk",
+          "mapId": 151,
+          "x": 17,
+          "y": 10,
+          "arrivalMap": 151
+        },
+        {
+          "op": "walk",
+          "mapId": 151,
+          "x": 40,
+          "y": 14,
+          "arrivalMap": 151
+        },
+        {
+          "op": "ferry",
+          "mapId": 151,
+          "npc": 1,
+          "name": "Aeven Airdock",
+          "arrivalMap": 122,
+          "requireFree": true
+        },
+        {
+          "op": "walk",
+          "mapId": 122,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 22
+        },
+        {
+          "op": "walk",
+          "mapId": 22,
+          "x": 17,
+          "y": 32,
+          "arrivalMap": 14
+        },
+        {
+          "op": "walk",
+          "mapId": 14,
+          "x": 0,
+          "y": 13,
+          "arrivalMap": 44
+        },
+        {
+          "op": "walk",
+          "mapId": 44,
+          "x": 39,
+          "y": 42,
+          "arrivalMap": 49
+        },
+        {
+          "op": "walk",
+          "mapId": 49,
+          "x": 18,
+          "y": 42,
+          "arrivalMap": 49
+        }
+      ],
+      "evidence": "Skywonder free return confirmed October16; includes airport and Gardens arrival escape steps."
+    },
+    {
+      "startMap": 151,
+      "destinationMap": 49,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 151,
+          "x": 17,
+          "y": 10,
+          "arrivalMap": 151
+        },
+        {
+          "op": "walk",
+          "mapId": 151,
+          "x": 40,
+          "y": 14,
+          "arrivalMap": 151
+        },
+        {
+          "op": "ferry",
+          "mapId": 151,
+          "npc": 1,
+          "name": "Aeven Airdock",
+          "arrivalMap": 122,
+          "requireFree": true
+        },
+        {
+          "op": "walk",
+          "mapId": 122,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 22
+        },
+        {
+          "op": "walk",
+          "mapId": 22,
+          "x": 17,
+          "y": 32,
+          "arrivalMap": 14
+        },
+        {
+          "op": "walk",
+          "mapId": 14,
+          "x": 0,
+          "y": 13,
+          "arrivalMap": 44
+        },
+        {
+          "op": "walk",
+          "mapId": 44,
+          "x": 39,
+          "y": 42,
+          "arrivalMap": 49
+        },
+        {
+          "op": "walk",
+          "mapId": 49,
+          "x": 18,
+          "y": 42,
+          "arrivalMap": 49
+        }
+      ],
+      "evidence": "Skywonder free return confirmed October16; includes airport and Gardens arrival escape steps."
+    },
+    {
+      "startMap": 122,
+      "destinationMap": 49,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 122,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 22
+        },
+        {
+          "op": "walk",
+          "mapId": 22,
+          "x": 17,
+          "y": 32,
+          "arrivalMap": 14
+        },
+        {
+          "op": "walk",
+          "mapId": 14,
+          "x": 0,
+          "y": 13,
+          "arrivalMap": 44
+        },
+        {
+          "op": "walk",
+          "mapId": 44,
+          "x": 39,
+          "y": 42,
+          "arrivalMap": 49
+        },
+        {
+          "op": "walk",
+          "mapId": 49,
+          "x": 18,
+          "y": 42,
+          "arrivalMap": 49
+        }
+      ],
+      "evidence": "Skywonder free return confirmed October16; includes airport and Gardens arrival escape steps."
+    },
+    {
+      "startMap": 22,
+      "destinationMap": 49,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 22,
+          "x": 17,
+          "y": 32,
+          "arrivalMap": 14
+        },
+        {
+          "op": "walk",
+          "mapId": 14,
+          "x": 0,
+          "y": 13,
+          "arrivalMap": 44
+        },
+        {
+          "op": "walk",
+          "mapId": 44,
+          "x": 39,
+          "y": 42,
+          "arrivalMap": 49
+        },
+        {
+          "op": "walk",
+          "mapId": 49,
+          "x": 18,
+          "y": 42,
+          "arrivalMap": 49
+        }
+      ],
+      "evidence": "Skywonder free return confirmed October16; includes airport and Gardens arrival escape steps."
+    },
+    {
+      "startMap": 165,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 101,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 44,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 44,
+          "x": 47,
+          "y": 49,
+          "arrivalMap": 14
+        },
+        {
+          "op": "walk",
+          "mapId": 14,
+          "x": 21,
+          "y": 42,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 6,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 42,
+          "y": 90,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 13,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 13,
+          "x": 35,
+          "y": 62,
+          "arrivalMap": 14
+        },
+        {
+          "op": "walk",
+          "mapId": 14,
+          "x": 21,
+          "y": 42,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 6,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 42,
+          "y": 90,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 14,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 14,
+          "x": 21,
+          "y": 42,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 6,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 42,
+          "y": 90,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 15,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 6,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 42,
+          "y": 90,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 76,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 76,
+          "x": 51,
+          "y": 89,
+          "arrivalMap": 13
+        },
+        {
+          "op": "walk",
+          "mapId": 13,
+          "x": 35,
+          "y": 62,
+          "arrivalMap": 14
+        },
+        {
+          "op": "walk",
+          "mapId": 14,
+          "x": 21,
+          "y": 42,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 6,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 42,
+          "y": 90,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 49,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 49,
+          "x": 18,
+          "y": 45,
+          "arrivalMap": 44
+        },
+        {
+          "op": "walk",
+          "mapId": 44,
+          "x": 47,
+          "y": 49,
+          "arrivalMap": 14
+        },
+        {
+          "op": "walk",
+          "mapId": 14,
+          "x": 21,
+          "y": 42,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 6,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 42,
+          "y": 90,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 77,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 77,
+          "x": 26,
+          "y": 42,
+          "arrivalMap": 76
+        },
+        {
+          "op": "walk",
+          "mapId": 76,
+          "x": 51,
+          "y": 89,
+          "arrivalMap": 13
+        },
+        {
+          "op": "walk",
+          "mapId": 13,
+          "x": 35,
+          "y": 62,
+          "arrivalMap": 14
+        },
+        {
+          "op": "walk",
+          "mapId": 14,
+          "x": 21,
+          "y": 42,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 6,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 42,
+          "y": 90,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 19,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 21,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 21,
+          "x": 15,
+          "y": 10,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 6,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 42,
+          "y": 90,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 55,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 55,
+          "x": 0,
+          "y": 29,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 6,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 42,
+          "y": 90,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 59,
+      "destinationMap": 166,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 59,
+          "x": 5,
+          "y": 12,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Moonmurk Outpost",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 49,
+          "y": 34,
+          "arrivalMap": 165,
+          "expectTransition": true
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 55,
+          "y": 39,
+          "arrivalMap": 165
+        },
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 75,
+          "y": 0,
+          "arrivalMap": 166
+        },
+        {
+          "op": "walk",
+          "mapId": 166,
+          "x": 76,
+          "y": 56,
+          "arrivalMap": 166
+        }
+      ]
+    },
+    {
+      "startMap": 391,
+      "destinationMap": 392,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 391,
+          "x": 18,
+          "y": 14,
+          "arrivalMap": 392
+        },
+        {
+          "op": "walk",
+          "mapId": 392,
+          "x": 11,
+          "y": 59,
+          "arrivalMap": 392
+        }
+      ]
+    },
+    {
+      "startMap": 392,
+      "destinationMap": 391,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 392,
+          "x": 2,
+          "y": 52,
+          "arrivalMap": 391
+        },
+        {
+          "op": "walk",
+          "mapId": 391,
+          "x": 7,
+          "y": 12,
+          "arrivalMap": 391
+        }
+      ]
+    },
+    {
+      "startMap": 19,
+      "destinationMap": 307,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Josand Port",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 287
+        },
+        {
+          "op": "walk",
+          "mapId": 287,
+          "x": 16,
+          "y": 2,
+          "arrivalMap": 288
+        },
+        {
+          "op": "walk",
+          "mapId": 288,
+          "x": 3,
+          "y": 20,
+          "arrivalMap": 289
+        },
+        {
+          "op": "walk",
+          "mapId": 289,
+          "x": 58,
+          "y": 45,
+          "arrivalMap": 289
+        },
+        {
+          "op": "walk",
+          "mapId": 289,
+          "x": 7,
+          "y": 29,
+          "arrivalMap": 307
+        },
+        {
+          "op": "walk",
+          "mapId": 307,
+          "x": 16,
+          "y": 15,
+          "arrivalMap": 307
+        }
+      ],
+      "evidence": "October23 live:fullHP480 at all arrivals; Josand ticket bought only when missing,120Eons; post-unlock Captain Scuba quest225 Take me there moved307\u2192391(2,7). Arrival clearance included."
+    },
+    {
+      "startMap": 287,
+      "destinationMap": 307,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 287,
+          "x": 16,
+          "y": 2,
+          "arrivalMap": 288
+        },
+        {
+          "op": "walk",
+          "mapId": 288,
+          "x": 3,
+          "y": 20,
+          "arrivalMap": 289
+        },
+        {
+          "op": "walk",
+          "mapId": 289,
+          "x": 58,
+          "y": 45,
+          "arrivalMap": 289
+        },
+        {
+          "op": "walk",
+          "mapId": 289,
+          "x": 7,
+          "y": 29,
+          "arrivalMap": 307
+        },
+        {
+          "op": "walk",
+          "mapId": 307,
+          "x": 16,
+          "y": 15,
+          "arrivalMap": 307
+        }
+      ],
+      "evidence": "October23 live:fullHP480 at all arrivals; Josand ticket bought only when missing,120Eons; post-unlock Captain Scuba quest225 Take me there moved307\u2192391(2,7). Arrival clearance included."
+    },
+    {
+      "startMap": 288,
+      "destinationMap": 307,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 288,
+          "x": 3,
+          "y": 20,
+          "arrivalMap": 289
+        },
+        {
+          "op": "walk",
+          "mapId": 289,
+          "x": 58,
+          "y": 45,
+          "arrivalMap": 289
+        },
+        {
+          "op": "walk",
+          "mapId": 289,
+          "x": 7,
+          "y": 29,
+          "arrivalMap": 307
+        },
+        {
+          "op": "walk",
+          "mapId": 307,
+          "x": 16,
+          "y": 15,
+          "arrivalMap": 307
+        }
+      ],
+      "evidence": "October23 live:fullHP480 at all arrivals; Josand ticket bought only when missing,120Eons; post-unlock Captain Scuba quest225 Take me there moved307\u2192391(2,7). Arrival clearance included."
+    },
+    {
+      "startMap": 289,
+      "destinationMap": 307,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 289,
+          "x": 7,
+          "y": 29,
+          "arrivalMap": 307
+        },
+        {
+          "op": "walk",
+          "mapId": 307,
+          "x": 16,
+          "y": 15,
+          "arrivalMap": 307
+        }
+      ],
+      "evidence": "October23 live:fullHP480 at all arrivals; Josand ticket bought only when missing,120Eons; post-unlock Captain Scuba quest225 Take me there moved307\u2192391(2,7). Arrival clearance included."
+    },
+    {
+      "startMap": 307,
+      "destinationMap": 391,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 307,
+          "x": 16,
+          "y": 15,
+          "arrivalMap": 307
+        },
+        {
+          "op": "quest-travel",
+          "mapId": 307,
+          "npc": 1,
+          "questId": 225,
+          "requiredQuest": 188,
+          "choiceText": "Take me there",
+          "arrivalMap": 391
+        },
+        {
+          "op": "walk",
+          "mapId": 391,
+          "x": 7,
+          "y": 12,
+          "arrivalMap": 391
+        }
+      ],
+      "evidence": "October23 live:fullHP480 at all arrivals; Josand ticket bought only when missing,120Eons; post-unlock Captain Scuba quest225 Take me there moved307\u2192391(2,7). Arrival clearance included."
+    },
+    {
+      "startMap": 22,
+      "destinationMap": 152,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 22,
+          "x": 28,
+          "y": 20,
+          "arrivalMap": 22
+        },
+        {
+          "op": "walk",
+          "mapId": 22,
+          "x": 38,
+          "y": 14,
+          "arrivalMap": 22
+        },
+        {
+          "op": "ferry",
+          "mapId": 22,
+          "npc": 2,
+          "name": "Skyworld Airdock",
+          "arrivalMap": 121,
+          "fare": {
+            "ticketItemId": 748,
+            "tickets": 1,
+            "unitEons": 140,
+            "supplyMaps": [
+              22
+            ]
+          }
+        },
+        {
+          "op": "walk",
+          "mapId": 121,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 151
+        },
+        {
+          "op": "walk",
+          "mapId": 151,
+          "x": 37,
+          "y": 15,
+          "arrivalMap": 151
+        },
+        {
+          "op": "walk",
+          "mapId": 151,
+          "x": 17,
+          "y": 6,
+          "arrivalMap": 152
+        },
+        {
+          "op": "walk",
+          "mapId": 152,
+          "x": 27,
+          "y": 64,
+          "arrivalMap": 152
+        }
+      ],
+      "evidence": "October24 live fullHP500: airport ticket counter28,20 /Flynn1, AirTicket748140Eons; Holly2 offers exact Skyworld Airdock,1ticket; board12119,15; ship exit14,15 arrives15139,15; clear37,15; exit17,6 arrives15227,64. Ticket purchase and consumption confirmed separately; automatic shortfall wrapper offline-tested, full automatic detour pending live verification."
+    },
+    {
+      "startMap": 21,
+      "destinationMap": 14,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 21,
+          "x": 15,
+          "y": 10,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 27,
+          "arrivalMap": 15
+        },
+        {
+          "op": "walk",
+          "mapId": 15,
+          "x": 38,
+          "y": 0,
+          "arrivalMap": 14
+        }
+      ],
+      "evidence": "October24 bank-to-north-entrance route confirmed500/500HP with bank arrival clearance."
+    },
+    {
+      "startMap": 152,
+      "destinationMap": 154,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 152,
+          "x": 9,
+          "y": 27,
+          "arrivalMap": 153
+        },
+        {
+          "op": "walk",
+          "mapId": 153,
+          "x": 55,
+          "y": 40,
+          "arrivalMap": 153
+        },
+        {
+          "op": "walk",
+          "mapId": 153,
+          "x": 36,
+          "y": 61,
+          "arrivalMap": 154
+        },
+        {
+          "op": "walk",
+          "mapId": 154,
+          "x": 57,
+          "y": 14,
+          "arrivalMap": 154
+        }
+      ],
+      "evidence": "October24 actual walking152\u2192153\u2192154 confirmed500/500HPthroughout,30.78seconds from15226,56;153arrival55,40;154arrival57,12clear57,14. No reverse direction inferred."
+    },
+    {
+      "startMap": 153,
+      "destinationMap": 154,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 153,
+          "x": 36,
+          "y": 61,
+          "arrivalMap": 154
+        },
+        {
+          "op": "walk",
+          "mapId": 154,
+          "x": 57,
+          "y": 14,
+          "arrivalMap": 154
+        }
+      ],
+      "evidence": "October24 actual walking152\u2192153\u2192154 confirmed500/500HPthroughout,30.78seconds from15226,56;153arrival55,40;154arrival57,12clear57,14. No reverse direction inferred."
+    },
+    {
+      "startMap": 384,
+      "destinationMap": 307,
+      "steps": [
+        {
+          "op": "quest-travel",
+          "mapId": 384,
+          "npc": 1,
+          "questId": 227,
+          "requiredQuest": 188,
+          "choiceText": "Goto: Josand",
+          "arrivalMap": 307
+        },
+        {
+          "op": "walk",
+          "mapId": 307,
+          "x": 13,
+          "y": 18,
+          "arrivalMap": 307
+        }
+      ],
+      "evidence": "October25 live: escaped408 via394/393/392/391 at fullHP500;391(0,7) boarded384(5,21); Captain Scuba1 quest227 fresh Goto: Josand reply arrived307(13,18),HP500. Collapsed408 passage is not a walking return route."
+    },
+    {
+      "startMap": 391,
+      "destinationMap": 307,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 391,
+          "x": 0,
+          "y": 7,
+          "arrivalMap": 384
+        },
+        {
+          "op": "walk",
+          "mapId": 384,
+          "x": 5,
+          "y": 21,
+          "arrivalMap": 384
+        },
+        {
+          "op": "quest-travel",
+          "mapId": 384,
+          "npc": 1,
+          "questId": 227,
+          "requiredQuest": 188,
+          "choiceText": "Goto: Josand",
+          "arrivalMap": 307
+        },
+        {
+          "op": "walk",
+          "mapId": 307,
+          "x": 13,
+          "y": 18,
+          "arrivalMap": 307
+        }
+      ],
+      "evidence": "October25 live: escaped408 via394/393/392/391 at fullHP500;391(0,7) boarded384(5,21); Captain Scuba1 quest227 fresh Goto: Josand reply arrived307(13,18),HP500. Collapsed408 passage is not a walking return route."
+    },
+    {
+      "startMap": 287,
+      "destinationMap": 19,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 287,
+          "x": 29,
+          "y": 40,
+          "arrivalMap": 287
+        },
+        {
+          "op": "ferry",
+          "mapId": 287,
+          "npc": 1,
+          "name": "Aeven Port",
+          "requireFree": true,
+          "arrivalMap": 110,
+          "npcDefinitionId": 96
+        },
+        {
+          "op": "walk",
+          "mapId": 110,
+          "x": 15,
+          "y": 15,
+          "arrivalMap": 110
+        },
+        {
+          "op": "walk",
+          "mapId": 110,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 52,
+          "y": 24,
+          "arrivalMap": 19
+        }
+      ],
+      "evidence": "October25 live: Boatman1 Josand SeaLiner110 uniquely offered free Aeven Port. Board110(18,15); exit14,15 after clearing occupied exit15,15; arrived19(52,24),HP500 throughout."
+    },
+    {
+      "startMap": 110,
+      "destinationMap": 19,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 110,
+          "x": 15,
+          "y": 15,
+          "arrivalMap": 110
+        },
+        {
+          "op": "walk",
+          "mapId": 110,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 52,
+          "y": 24,
+          "arrivalMap": 19
+        }
+      ],
+      "evidence": "October25 live return ferry exit, HP500 throughout; this ship publishes only the free Aeven destination."
+    },
+    {
+      "startMap": 19,
+      "destinationMap": 362,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 42,
+          "y": 52,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 35,
+          "name": "Port Of Shadows",
+          "arrivalMap": 104,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 2,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          }
+        },
+        {
+          "op": "walk",
+          "mapId": 104,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 360
+        },
+        {
+          "op": "walk",
+          "mapId": 360,
+          "x": 29,
+          "y": 40,
+          "arrivalMap": 361
+        },
+        {
+          "op": "walk",
+          "mapId": 361,
+          "x": 25,
+          "y": 47,
+          "arrivalMap": 362
+        },
+        {
+          "op": "walk",
+          "mapId": 362,
+          "x": 27,
+          "y": 12,
+          "arrivalMap": 362
+        }
+      ],
+      "evidence": "Reuse established aeven-to-shadow-border.json traversal and documented miner recovery corridor; 2 Boat Tickets per October20 confirmed Shadow crossing. No live traversal performed October26."
+    },
+    {
+      "startMap": 360,
+      "destinationMap": 19,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 360,
+          "x": 28,
+          "y": 70,
+          "arrivalMap": 360
+        },
+        {
+          "op": "ferry",
+          "mapId": 360,
+          "npc": 1,
+          "name": "Aeven Port",
+          "arrivalMap": 112,
+          "requireFree": true
+        },
+        {
+          "op": "walk",
+          "mapId": 112,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 19
+        }
+      ],
+      "evidence": "October26 live: Retired Captain1 at Shadow Island360(27,71), approached28,70; free Aeven Port offer on Shadow SeaLiner112, boarded112(20,15), exit14,15 arrived Aeven19(43,58). Server arrival differs from static ship portal; retain destination-dependent transport as one complete directed leg."
+    },
+    {
+      "startMap": 165,
+      "destinationMap": 19,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 165,
+          "x": 32,
+          "y": 37,
+          "arrivalMap": 165
+        },
+        {
+          "op": "ferry",
+          "mapId": 165,
+          "npc": 1,
+          "name": "Aeven Port",
+          "arrivalMap": 103,
+          "requireFree": true
+        },
+        {
+          "op": "walk",
+          "mapId": 103,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 52,
+          "y": 24,
+          "arrivalMap": 19
+        }
+      ],
+      "evidence": "October27 live:BoatManager1 MoonmurksSeaLiner103 uniquely offered freeAevenPort;board103(18,15),exit14,15\u219219(52,24),HP520 throughout. Offer/arrival snapshots:misc-moonmurks-return-offer-20261027.json,misc-moonmurks-return-arrival-20261027.json. Approach from eastern compartment requires ordinary same-map gate discovery."
+    },
+    {
+      "startMap": 19,
+      "destinationMap": 85,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 14,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 33,
+          "name": "Tropica Port",
+          "arrivalMap": 101,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          },
+          "npcDefinitionId": 94
+        },
+        {
+          "op": "walk",
+          "mapId": 101,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 85
+        },
+        {
+          "op": "walk",
+          "mapId": 85,
+          "x": 10,
+          "y": 23,
+          "arrivalMap": 85
+        }
+      ],
+      "evidence": "October27 live:Boatman33 AevenSeaLiner101 offeredTropicaPort for1BoatTicket,120Eon shortfall purchased/reconciled;board101(22,15),exit14,15\u219285(10,24),clear10,23,HP520. Evidence:misc-tropica-outbound-offer-20261027.json,misc-tropica-arrival-20261027.json. The earlier unconfirmed boarding used a stale spent ticket and was reconciled by safe reconnect before purchase."
+    },
+    {
+      "startMap": 85,
+      "destinationMap": 19,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 85,
+          "x": 15,
+          "y": 18,
+          "arrivalMap": 85
+        },
+        {
+          "op": "ferry",
+          "mapId": 85,
+          "npc": 15,
+          "name": "Aeven Port",
+          "arrivalMap": 102,
+          "requireFree": true
+        },
+        {
+          "op": "walk",
+          "mapId": 102,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 52,
+          "y": 24,
+          "arrivalMap": 19
+        }
+      ],
+      "evidence": "October27 live:Boatman15 TropicaSeaLiner102 uniquely offered freeAevenPort;board102(18,15),exit14,15\u219219(52,24),HP520. Evidence:misc-tropica-return-offer-20261027.json,misc-tropica-return-arrival-20261027.json."
+    },
+    {
+      "startMap": 701,
+      "destinationMap": 44,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 701,
+          "x": 13,
+          "y": 37,
+          "arrivalMap": 701
+        },
+        {
+          "op": "ferry",
+          "mapId": 701,
+          "npc": 1,
+          "name": "Aeven Station",
+          "requireFree": true,
+          "arrivalMap": 144
+        },
+        {
+          "op": "walk",
+          "mapId": 144,
+          "x": 3,
+          "y": 25,
+          "arrivalMap": 44
+        },
+        {
+          "op": "walk",
+          "mapId": 44,
+          "x": 9,
+          "y": 35,
+          "arrivalMap": 44
+        }
+      ],
+      "evidence": "October27 live: Conductor1 Railroad145 uniquely offered free Aeven Station; Fields144,3,16,44,9,34. Board144(3,16),exit3,25\u219244(9,34),clear9,35;HP540,cash61303 unchanged. Evidence: misc-free-train-return-offer-20261027.json and misc-free-train-return-arrival-20261027.json."
+    },
+    {
+      "startMap": 19,
+      "destinationMap": 175,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 42,
+          "y": 52,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 35,
+          "name": "Port Of Despair",
+          "arrivalMap": 104,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 2,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          }
+        },
+        {
+          "op": "walk",
+          "mapId": 104,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 175
+        },
+        {
+          "op": "walk",
+          "mapId": 175,
+          "x": 9,
+          "y": 26,
+          "arrivalMap": 175
+        }
+      ],
+      "evidence": "October28 live: Retired Captain SeaLiner104 offered Port Of Despair Fields[5,104,20,15,175,9,27,2]; 6\u21924 BoatTickets, boarded104 then exited14,15\u2192175(9,27), cleared9,26,540HP. tea-despair-boarding-20261028.json and active quest run."
+    },
+    {
+      "startMap": 175,
+      "destinationMap": 19,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 175,
+          "x": 11,
+          "y": 20,
+          "arrivalMap": 175
+        },
+        {
+          "op": "ferry",
+          "mapId": 175,
+          "npc": 1,
+          "name": "Aeven Port",
+          "arrivalMap": 105,
+          "requireFree": true
+        },
+        {
+          "op": "walk",
+          "mapId": 105,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 43,
+          "y": 57,
+          "arrivalMap": 19
+        }
+      ],
+      "evidence": "October28 live:RetiredCaptain1 DispairSeaLiner105 freeAevenPort Fields[1,105,20,15,19,43,58,0]; confirmed105 then19(43,58),clear43,57,540HP."
+    },
+    {
+      "startMap": 19,
+      "destinationMap": 236,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 42,
+          "y": 52,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 35,
+          "name": "Port Of Haunted Hallows",
+          "arrivalMap": 104,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          }
+        },
+        {
+          "op": "walk",
+          "mapId": 104,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 236
+        },
+        {
+          "op": "walk",
+          "mapId": 236,
+          "x": 19,
+          "y": 37,
+          "arrivalMap": 236
+        }
+      ],
+      "evidence": "October28 live SeaLiner104 offer Fields[7,104,20,15,236,19,38,1],1ticket;104exit14,15\u2192236(19,38),clear19,37,540HP. tea-hallows-arrival-20261028.json."
+    },
+    {
+      "startMap": 236,
+      "destinationMap": 19,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 236,
+          "x": 21,
+          "y": 26,
+          "arrivalMap": 236
+        },
+        {
+          "op": "ferry",
+          "mapId": 236,
+          "npc": 1,
+          "name": "Aeven Port",
+          "arrivalMap": 108,
+          "requireFree": true
+        },
+        {
+          "op": "walk",
+          "mapId": 108,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 19
+        },
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 43,
+          "y": 57,
+          "arrivalMap": 19
+        }
+      ],
+      "evidence": "October28 live RetiredCaptain HauntedSeaLiner108 freeAevenPort Fields[1,108,20,15,19,43,58,0]; boarded108\u219219(43,58),clear43,57,540HP."
+    },
+    {
+      "startMap": 22,
+      "destinationMap": 250,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 22,
+          "x": 28,
+          "y": 20,
+          "arrivalMap": 22
+        },
+        {
+          "op": "walk",
+          "mapId": 22,
+          "x": 38,
+          "y": 14,
+          "arrivalMap": 22
+        },
+        {
+          "op": "ferry",
+          "mapId": 22,
+          "npc": 2,
+          "name": "Snowlandia Airdock",
+          "arrivalMap": 121,
+          "fare": {
+            "ticketItemId": 748,
+            "tickets": 1,
+            "unitEons": 140,
+            "supplyMaps": [
+              22
+            ]
+          }
+        },
+        {
+          "op": "walk",
+          "mapId": 121,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 250
+        }
+      ],
+      "evidence": "October 29 live Holly offer: Snowlandia Airdock, one Air Ticket, board 121 (19,15), arrive 250 (42,24). The published Skyworld leg and existing Snowlandia travel plan share the airliner exit (14,15). This composed leg has not been traversed live for Bigfoot."
+    },
+    {
+      "startMap": 19,
+      "destinationMap": 270,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 19,
+          "x": 61,
+          "y": 32,
+          "arrivalMap": 19
+        },
+        {
+          "op": "ferry",
+          "mapId": 19,
+          "npc": 34,
+          "npcDefinitionId": 242,
+          "name": "Nostalgia Port",
+          "arrivalMap": 106,
+          "fare": {
+            "ticketItemId": 747,
+            "tickets": 1,
+            "unitEons": 120,
+            "supplyMaps": [
+              19
+            ]
+          }
+        },
+        {
+          "op": "walk",
+          "mapId": 106,
+          "x": 14,
+          "y": 15,
+          "arrivalMap": 270
+        },
+        {
+          "op": "walk",
+          "mapId": 270,
+          "x": 36,
+          "y": 7,
+          "arrivalMap": 270
+        }
+      ],
+      "evidence": "November12 live: Boat Captain definition242 instance34 at Aeven19(62,32), approached61,32. Exact Nostalgia Port offer on Aeven SeaLiner106 cost1BoatTicket; purchased1for120Eons through existing reconciled supply flow. Boarded106(18,15), exit14,15 arrived270(36,6), cleared36,7; HP617/720 throughout. Complete directed service leg, not a static ship portal. Receipt:runs/nostalgia-route-20261112.json."
+    },
+    {
+      "startMap": 63,
+      "destinationMap": 1160,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 63,
+          "x": 0,
+          "y": 3,
+          "arrivalMap": 64,
+          "requiredItemId": 2082
+        },
+        {
+          "op": "walk",
+          "mapId": 64,
+          "x": 2,
+          "y": 8,
+          "arrivalMap": 64
+        },
+        {
+          "op": "seat-travel",
+          "mapId": 64,
+          "x": 2,
+          "y": 7,
+          "arrivalMap": 1160
+        }
+      ],
+      "evidence": "November23 live: owned Dream Key2082 opens upstairs63(0,3) to left room64(7,6); walk(2,8), sit bed(2,7), delayed server warp to Dreamworld1160(54,59). Keep keyed entrance and bed together: other inn rooms share64 but are disconnected."
+    },
+    {
+      "startMap": 1160,
+      "destinationMap": 64,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 1160,
+          "x": 54,
+          "y": 59,
+          "arrivalMap": 1160
+        },
+        {
+          "op": "seat-travel",
+          "mapId": 1160,
+          "x": 54,
+          "y": 58,
+          "arrivalMap": 64
+        },
+        {
+          "op": "walk",
+          "mapId": 64,
+          "x": 2,
+          "y": 8,
+          "arrivalMap": 64
+        }
+      ],
+      "evidence": "0460 Dreamworld bed tile 40 immediately south of portal (54,57) returning to Inn room (2,8), mirrored by the confirmed entry bed. Requires live seat arrival confirmation."
+    },
+    {
+      "startMap": 1160,
+      "destinationMap": 1170,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 1160,
+          "x": 31,
+          "y": 11,
+          "arrivalMap": 1160
+        },
+        {
+          "op": "quest-travel",
+          "mapId": 1160,
+          "npc": 27,
+          "npcDefinitionId": 832,
+          "questId": 164,
+          "requiredActiveQuest": 164,
+          "choiceText": "I am ready!",
+          "arrivalMap": 1170,
+          "acknowledge": true,
+          "refreshAfterArrival": true
+        }
+      ],
+      "evidence": "November23 live: Batmaso832 fresh instance27 offered active Lucky Dreams164 return: I am ready!, then choice-free acknowledgement; confirmed Nightmare1170(8,8), state6. The sleep scene can retain input lock after arrival; reconcile confirmed destination through normal session refresh, never replay travel dialogue."
+    },
+    {
+      "startMap": 1160,
+      "destinationMap": 1170,
+      "steps": [
+        {
+          "op": "walk",
+          "mapId": 1160,
+          "x": 31,
+          "y": 11,
+          "arrivalMap": 1160
+        },
+        {
+          "op": "quest-travel",
+          "mapId": 1160,
+          "npc": 27,
+          "npcDefinitionId": 832,
+          "questId": 165,
+          "choiceText": "I will rescue them",
+          "arrivalMap": 1170,
+          "acknowledge": true,
+          "refreshAfterArrival": true,
+          "dialogueHeaderQuestId": 164,
+          "requiredQuest": 164,
+          "acceptChoices": [
+            "Can I help?",
+            "I will rescue them"
+          ]
+        }
+      ],
+      "evidence": "December3 live after completing164: sole offered165 title uses header164; Can I help? then I will rescue them accepted165 and warped1170(8,8). Preserve exact keyed sequence, December 3 active165 after respawn offered Bogoman captured them! or I will rescue them; match the latter exactly, and post-arrival refresh. Original active164 itinerary retained."
+    }
+  ],
+  "destructibleObstacles": [
+    {
+      "mapId": 283,
+      "definitions": [
+        751,
+        752
+      ],
+      "evidence": "Current ENF Roadblock751/752: passive behavior1,level0,2000HP,zero damage/EXP; roadblock spawns physically occupy the full Nostalgia Cave corridor. Only explicit catalog obstacles may be cleared after a settled unreachable route; fresh occupancy, not EXP or disappearance-as-kill, determines replanning."
+    }
+  ]
+}
