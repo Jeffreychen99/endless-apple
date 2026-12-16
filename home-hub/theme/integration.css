@@ -1,0 +1,682 @@
+
+/* base */
+
+
+.eo-viewer{background:#13241f;border-radius:16px;overflow:hidden;min-height:240px;display:grid;place-items:center;margin:24px 0}.eo-viewer img{width:100%;height:auto;display:block;image-rendering:pixelated}.eo-viewer p{padding:24px;color:#c9d6c8}.eo-viewer [hidden]{display:none}.eo-controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}.eo-controls label{font-size:13px}.eo-controls select{display:block;width:100%;min-height:44px;margin-top:8px;padding:10px;border:1px solid #cdd6c8;border-radius:10px;font:inherit;font-size:16px;background:#fffefa}#eo-output{white-space:pre-wrap;overflow-wrap:anywhere;max-height:300px;overflow:auto;font-size:12px}#eo-error{color:#a33b2c}@media(max-width:600px){.eo-controls{grid-template-columns:1fr}.eo-viewer{min-height:200px}}
+
+/* theme */
+
+html body :is(.error,#error,#chat-error,#eo-error,.negative,.finance-negative){color:#ffaea3}
+
+/* hub */
+
+html body #eo-start:hover:not(:disabled){background:#ffe867;color:#080b19}
+/* Spectator: the game remains a clean 4:3 canvas inside the shared blue frame. */
+.playtest-heading{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:24px}.playtest-heading h1{margin:4px 0}.playtest-heading p{margin:0}
+.playtest-layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(280px,1fr);gap:24px;align-items:start}
+.spectator-shell{border:2px solid #5868b8;border-radius:12px;padding:5px;background:#0b1230;box-shadow:inset 0 0 0 2px #253574}
+.spectator-title{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;background:#121c41;border-bottom:1px solid #485588;font:600 14px var(--hub-display);letter-spacing:.08em;text-transform:uppercase;color:#c9d0eb}
+.spectator-title span:last-child{color:#e4bf4a}
+html body .eo-viewer{aspect-ratio:4/3;min-height:0;background:radial-gradient(ellipse at center,#152047,#05091b 70%);margin:0;border-radius:0;position:relative;overflow:hidden;display:grid;place-items:center}
+.eo-viewer::before,.eo-viewer::after{content:'';position:absolute;width:22px;height:22px;border:2px solid #8290c8;pointer-events:none;z-index:1}.eo-viewer::before{left:12px;top:12px;border-right:0;border-bottom:0}.eo-viewer::after{right:12px;bottom:12px;border-left:0;border-top:0}
+html body .eo-viewer img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated;grid-area:1/1;z-index:0}
+html body .eo-viewer p{text-align:center;max-width:340px;color:#b4bedb;font-size:16px}
+html body #eo-stats{padding:12px 14px;margin:0;font-size:13px;background:#0c1430;min-height:40px}
+html body .playtest-controls{margin:0;padding:20px}.playtest-controls h2{font:italic 700 28px var(--hub-display);margin:0 0 16px}
+html body .playtest-controls .eo-controls{grid-template-columns:1fr;gap:14px}.eo-controls label{font-size:14px!important}.playtest-controls .chat-actions{flex-wrap:wrap}.playtest-controls .chat-actions button{flex:1}
+html body .playtest-chat{margin-top:28px}.playtest-chat .section-title{padding:12px 0}.playtest-chat h2{font:italic 700 30px var(--hub-display);margin:0}.playtest-chat .chat-panel{margin-top:0}
+@media(max-width:800px){.playtest-layout{grid-template-columns:1fr}.playtest-heading{align-items:flex-start;flex-direction:column;gap:12px}}
+@media(max-width:600px){.playtest-heading h1{font-size:36px}.spectator-title{font-size:13px}.playtest-chat h2{font-size:25px}.playtest-controls .chat-actions button{min-width:120px}}
+/* Responsive playtest command center */
+html body.endless-page main{max-width:1560px}
+.eo-heading-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+html body .playtest-layout{grid-template-columns:minmax(0,1fr) 310px;gap:20px}
+html body .eo-viewer{aspect-ratio:16/10}
+html body .eo-viewer img{object-fit:cover}
+html body button.eo-kill{background:#762b36;color:#fff;border-color:#dd7b85}
+#eo-handoff{font-size:13px;color:#bbc5e4;line-height:1.5}
+.eo-telemetry{margin:28px 0;border-top:2px solid #4a5c98;padding-top:18px}
+.eo-telemetry .section-title{display:flex;align-items:baseline;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.eo-telemetry h2{font:italic 700 30px var(--hub-display);margin:0}
+#eo-metrics-status{font-size:13px;color:#bec9ed}
+.eo-metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin:18px 0;border:1px solid #425181;background:#101b3a}
+.eo-metrics>div{padding:18px 14px;border-right:1px solid #425181}
+.eo-metrics dt{font-size:12px;color:#b8c4e5}.eo-metrics dd{margin:7px 0 0;color:#ffe47b;font-size:26px;font-weight:700;font-variant-numeric:tabular-nums}
+.eo-breakdowns{display:grid;grid-template-columns:1fr 1fr;gap:24px}.eo-breakdowns>section{padding:18px;background:#0d1530;border:1px solid #364777}.eo-breakdowns h3{margin:0 0 14px;font-size:17px}
+.eo-activity{display:grid;grid-template-columns:1fr auto;gap:6px 16px;margin-bottom:12px;font-size:13px;text-transform:capitalize}.eo-activity progress{grid-column:1/-1;width:100%;height:7px;accent-color:#ffdb63;border:0}.eo-activity progress::-webkit-progress-bar{background:#263357}.eo-activity progress::-webkit-progress-value{background:#ffdb63}
+#eo-loot{padding-left:18px;font-size:14px;line-height:1.8}
+@media(max-width:1050px){html body .playtest-layout{grid-template-columns:1fr}.eo-metrics{grid-template-columns:repeat(3,1fr)}html body .playtest-controls .eo-controls{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:600px){.eo-metrics{grid-template-columns:repeat(2,1fr)}.eo-metrics dd{font-size:23px}.eo-breakdowns{grid-template-columns:1fr}.eo-heading-actions{align-items:flex-start;flex-direction:column}.eo-heading-actions button{min-width:160px}html body .playtest-controls .eo-controls{grid-template-columns:1fr}html body .eo-viewer{aspect-ratio:4/3}}
+
+/* Game-first phone layout and in-view vitals. */
+html body .eo-viewer img{transform:scale(1.5);transform-origin:center}
+html body .eo-viewer.overview img{transform:none}
+html body .spectator-title{align-items:center;gap:10px}
+html body #eo-zoom{min-height:44px;padding:7px 10px;font-size:12px;letter-spacing:0;text-transform:none;background:#111b3b;color:#ffe18b;border:1px solid #526395}
+.eo-hud{position:absolute;top:8px;left:8px;right:8px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;z-index:3;pointer-events:none}
+.eo-vital{min-width:0;background:#070d20e8;border:1px solid #7181ac;padding:5px 7px;box-shadow:0 2px 5px #0008}
+.eo-vital>div{display:flex;justify-content:space-between;gap:4px;color:#fff;font-size:12px;line-height:1.3;font-variant-numeric:tabular-nums}
+.eo-vital progress{display:block;width:100%;height:7px;margin-top:4px;border:0;background:#27324b;accent-color:var(--vital-color)}
+.eo-vital progress::-webkit-progress-bar{background:#27324b}.eo-vital progress::-webkit-progress-value{background:var(--vital-color)}.eo-vital progress::-moz-progress-bar{background:var(--vital-color)}
+.eo-vital.hp{--vital-color:#ed6673}.eo-vital.mana{--vital-color:#62afff}.eo-vital.tnl{--vital-color:#f5d969}.eo-vital progress.unknown{opacity:.3}
+html body.endless-page .playtest-chat{margin-top:16px}html body.endless-page .playtest-chat h2{font-size:23px}
+html body.endless-page .chat-panel{padding:12px;margin-bottom:16px}
+html body.endless-page #chat-messages{min-height:0;max-height:180px;padding:0}
+html body.endless-page #chat-messages>p{margin:8px 0;font-size:13px}
+html body.endless-page .chat-message{padding:10px;margin-bottom:8px}
+html body.endless-page .chat-panel textarea{padding:10px;margin:6px 0}
+html body.endless-page .chat-panel .finance-note{font-size:12px;margin:0 0 8px}
+html body.endless-page .chat-context{margin-top:6px}
+@media(max-width:600px){
+ html body.endless-page main{padding:12px 12px 24px}
+ html body.endless-page>header{padding:8px 12px}
+ html body.endless-page .playtest-heading{display:grid;grid-template-columns:1fr auto;gap:8px;margin-bottom:12px;align-items:center}
+ html body.endless-page .playtest-heading h1{font-size:27px}
+ html body.endless-page .playtest-heading .eyebrow{font-size:9px;letter-spacing:1.5px}
+ .eo-heading-actions{display:contents}
+ .eo-heading-actions #eo-status{grid-column:1/-1;font-size:12px}
+ .eo-heading-actions #eo-ask{min-width:0;padding:8px 12px;min-height:44px;font-size:13px}
+ html body.endless-page .spectator-shell{margin-left:-12px;margin-right:-12px;border-left:0;border-right:0;border-radius:0;padding:0;box-shadow:none}
+ html body.endless-page .spectator-title{padding:4px 10px;font-size:11px}
+ html body.endless-page .eo-viewer{aspect-ratio:1/1}
+ html body.endless-page .eo-viewer img{transform:scale(1.65)}
+ html body.endless-page .eo-viewer.overview img{transform:none}
+ .eo-hud{top:6px;left:6px;right:6px;gap:4px}.eo-vital{padding:5px}.eo-vital>div{font-size:10px}
+ html body.endless-page #eo-stats{padding:8px 10px;min-height:0;font-size:12px}}
+html body.endless-page .playtest-heading{flex:none;margin-bottom:10px;gap:8px}
+html body.endless-page .playtest-heading h1{font-size:30px}
+html body.endless-page .playtest-heading .eyebrow{display:none}
+html body.endless-page .app-screen:has(>.spectator-shell){overflow:hidden;padding:0;display:flex;scrollbar-gutter:auto}
+html body.endless-page .spectator-shell{flex:1;min-height:0;display:flex;flex-direction:column;width:100%;margin:0;border-radius:5px;padding:0}
+html body.endless-page .spectator-title{flex:none;padding:3px 10px}
+html body.endless-page .eo-viewer{flex:1;min-height:0;aspect-ratio:auto;display:block}
+html body.endless-page .eo-viewer img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+html body.endless-page .eo-viewer>p{position:absolute;top:45%;left:10%;right:10%;max-width:none;margin:0}
+html body.endless-page #eo-stats{flex:none;padding:7px 10px;min-height:0}
+html body.endless-page .playtest-controls{max-width:820px;margin:0 auto;padding:14px}
+html body.endless-page .playtest-controls>p:first-of-type{font-size:13px;line-height:1.4;margin:0 0 10px}
+html body.endless-page .playtest-controls .eo-controls{grid-template-columns:repeat(3,minmax(0,1fr))}
+html body.endless-page .eo-telemetry{border:0;margin:0;padding:0;height:100%}
+html body.endless-page .eo-metrics{grid-template-columns:repeat(3,minmax(0,1fr));margin:14px 0}
+html body.endless-page .app-screen:has(>.playtest-chat){display:flex;overflow:hidden}
+html body.endless-page .playtest-chat{display:flex;flex-direction:column;flex:1;min-height:0;margin:0}
+html body.endless-page .playtest-chat .section-title{padding:4px 0;flex:none}
+html body.endless-page .playtest-chat .chat-panel{flex:1;min-height:0;display:flex;flex-direction:column;overflow:hidden;margin:0}
+html body.endless-page #chat-messages{flex:1;min-height:0;max-height:none;overflow:auto}
+html body.endless-page #chat-prompts{max-height:30dvh;overflow:auto}html body.endless-page .chat-context{display:none}
+html body.endless-page #chat-form{flex:none}html body.endless-page .chat-panel .finance-note{font-size:11px}
+@media(max-width:600px){
+ html body.endless-page main{padding:8px 0 0}
+ html body.endless-page .playtest-heading{padding:0 10px;margin-bottom:6px}
+ html body.endless-page .playtest-heading h1{font-size:25px}
+ html body.endless-page .screen-nav{padding-left:8px;padding-right:8px}
+ html body.endless-page .spectator-shell{border-left:0;border-right:0;border-radius:0}
+ html body.endless-page .app-screen:not(:has(>.spectator-shell)){padding:4px 10px}
+ html body.endless-page .playtest-controls .eo-controls{grid-template-columns:1fr;gap:7px}
+ html body.endless-page .playtest-controls h2{font-size:23px;margin-bottom:8px}
+ html body.endless-page .eo-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}
+ html body.endless-page .eo-metrics>div{padding:14px 10px}}
+@media(max-height:550px){html body.endless-page .playtest-heading{display:none}}
+html body.endless-page>header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+html body.endless-page .project-title{font-size:clamp(19px,4.7vw,28px);margin:0;font-style:normal}
+html body.endless-page #eo-status{font-size:12px;margin:0 0 4px;flex:none}
+html body.endless-page #eo-status:empty{display:none}
+html body.endless-page .eo-viewer img{transform:none;object-fit:cover}
+html body.endless-page .spectator-shell{border:0;background:transparent;box-shadow:none}
+html body.endless-page .eo-metrics{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:8px;margin:0;padding:10px 4px;flex:none;background:#03091b55}
+html body.endless-page .eo-metrics>div{padding:0;background:none;border:0;min-width:0}
+html body.endless-page .eo-metrics dt{font-size:11px;color:#b2bddb}
+html body.endless-page .eo-metrics dd{font-size:18px;margin:4px 0 0;overflow-wrap:anywhere}
+.eo-stop-row{display:flex;align-items:center;gap:12px;flex:none;padding:4px}
+html body.endless-page .eo-stop-row #eo-handoff{font-size:11px;margin:0}
+html body.endless-page .eo-stop-row button{white-space:nowrap;min-height:38px;font-size:12px;padding:6px 12px}
+@media(max-width:700px){html body.endless-page .eo-metrics{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px 4px}html body.endless-page .eo-metrics dd{font-size:16px;margin:2px 0 0}}
+
+html body.endless-page .eo-stop-row #eo-handoff:empty,html body.endless-page #eo-profile:empty{display:none}html body.endless-page .eo-telemetry{height:auto}.eo-breakdowns{display:grid;grid-template-columns:1fr 1fr;gap:16px}@media(max-width:600px){.eo-breakdowns{grid-template-columns:1fr}}
+html body.endless-page>header {justify-content:flex-start;gap:12px}
+html body.endless-page .project-title {
+  border-left:1px solid #7185bf69;padding-inline-start:12px;
+  font-weight:500;font-family:inherit;font-size:clamp(15px,4.1vw,22px);
+}
+.eo-watch-sidebar {min-width:0;flex:none}
+@media(min-width:900px) {
+  html body.endless-page #screen-watch {justify-content:center}
+  html body.endless-page .spectator-shell {
+    display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,26%);
+    gap:16px;align-self:stretch;grid-template-rows:minmax(0,1fr);max-width:1190px;width:100%;
+  }
+  html body.endless-page .eo-watch-sidebar {
+    display:flex;flex-direction:column;gap:10px;overflow:auto;align-self:start;max-height:100%;
+    border:1px solid #465787;border-radius:5px;background:#081229b0;
+    padding:12px;
+  }
+  html body.endless-page .eo-metrics {
+    grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;
+    border:0;background:none;padding:4px;
+  }
+  html body.endless-page .eo-stop-row {margin-top:auto;flex-wrap:wrap}
+  html body.endless-page .playtest-layout,html body.endless-page .screen-nav {width:min(100%,1190px);align-self:center}}
+@media(max-width:700px) {
+  html body.endless-page .playtest-controls .eo-controls {grid-template-columns:1fr}}
+
+/* Keep all session information beside the game, with a compact phone disclosure. */
+html body.endless-page .eo-extra-stats{margin:0;padding:0;border:0;background:none;min-height:0}
+html body.endless-page .eo-extra-stats>summary{min-height:40px;padding:10px 4px;color:#e4ca74;font-weight:600;cursor:pointer}
+.eo-extra-content{display:grid;gap:16px;padding:8px 4px}
+.eo-session-rates{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0}
+.eo-session-rates dt{font-size:11px;color:#b2bddb}
+.eo-session-rates dd{font-size:18px;font-weight:700;color:#ffe184;margin:4px 0 0}
+html body.endless-page .eo-watch-sidebar .eo-breakdowns{display:grid;grid-template-columns:1fr;gap:16px}
+html body.endless-page .eo-watch-sidebar .eo-breakdowns>section{padding:12px 0 0;border:0;border-top:1px solid #46578780;background:none;min-width:0}
+html body.endless-page .eo-watch-sidebar .eo-breakdowns h3{margin:0 0 10px;font-size:14px;font-weight:600;color:#d1d8e8}
+html body.endless-page #eo-activities,html body.endless-page #eo-loot{font-size:12px;color:#b2bddb;overflow-wrap:anywhere}
+html body.endless-page #eo-loot{margin:0;padding-left:16px;line-height:1.7}
+@media(min-width:900px){
+ html body.endless-page .eo-watch-sidebar{align-self:stretch;overflow:hidden}
+ html body.endless-page .eo-extra-stats{flex:1;overflow:auto;scrollbar-width:thin}
+ html body.endless-page .eo-extra-stats>summary{display:none}
+ html body.endless-page .eo-watch-sidebar .eo-stop-row{margin-top:0;padding-top:10px;border-top:1px solid #46578780}}
+@media(max-width:899px){
+ html body.endless-page .eo-extra-stats[open] .eo-extra-content{max-height:24dvh;overflow:auto;scrollbar-width:thin;padding:4px 8px 12px}
+ html body.endless-page .eo-extra-stats>summary{font-size:12px}
+ html body.endless-page .eo-watch-sidebar .eo-stop-row{padding-top:0}}
+
+/* Items take priority over activity timing beside and below the playtest. */
+html body.endless-page #eo-loot{width:100%;border-collapse:collapse;margin:0;padding:0;font-size:13px;line-height:1.35;table-layout:fixed}
+html body.endless-page #eo-loot th,html body.endless-page #eo-loot td{padding:9px 3px;border-bottom:1px solid #46578760;text-align:right;vertical-align:top;overflow-wrap:anywhere}
+html body.endless-page #eo-loot th:first-child{width:46%;text-align:left}
+html body.endless-page #eo-loot thead th{font-size:11px;font-weight:500;color:#adb7d7}
+html body.endless-page #eo-loot tbody th{font-weight:500;color:#d1d8e8}
+html body.endless-page #eo-loot tbody td{font-variant-numeric:tabular-nums;font-weight:650;color:#ffe184}
+@media(max-width:899px){html body.endless-page .eo-extra-stats{max-height:24dvh;overflow:auto;flex:none}html body.endless-page .eo-extra-content{gap:8px;padding:8px 4px}html body.endless-page #eo-loot{font-size:13px}}
+
+html body.endless-page #eo-output{max-height:clamp(6rem,30dvh,16rem);overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* controls */
+
+html body.endless-page .eo-watch-sidebar .eo-stop-row .hub-control{font-size:19px;padding:10px 36px 10px 24px;min-height:46px}
+
+/* feature-scenes */
+
+html body[data-melee-scene=options] .melee-scene-root :is(form,.eo-controls,.time-inputs,.fade-inputs){max-width:100%}
+/* Character Select: game stage + a separate, red player/session tray. */
+html body[data-melee-scene=character] .eo-watch-sidebar{position:relative;background:linear-gradient(#24131fdb,#090e1be8),url('melee-assets/character-tray.png') center/100% 100%!important;border:1px solid #a6adb2!important;border-top:5px solid #8d4049!important;border-radius:0!important;padding:22px 18px 14px!important;box-shadow:inset 0 0 0 3px #121820,0 0 0 2px #3b414c!important}
+html body[data-melee-scene=character] .eo-watch-sidebar::before{content:'SESSION';position:absolute;left:12px;top:0;background:#7a313b;border:1px solid #bbc0c7;padding:2px 10px;color:#f4d66a;font:14px MeleeMenu,sans-serif;transform:skewX(-10deg)}
+html body[data-melee-scene=character] .spectator-shell{border:2px solid #6b747f;box-shadow:0 0 0 3px #0a1019;padding:0!important;background:#02080f}
+html body[data-melee-scene=character] .eo-hud{gap:4px;padding:4px}
+html body[data-melee-scene=character] .eo-vital{border-radius:0!important;background:#10151ddf!important;border-color:#aab1b8!important}
+html body[data-melee-scene=character] .eo-metrics dd{color:#f2d56c}
+html body[data-melee-scene=character] .eo-watch-sidebar #eo-loot{font-size:14px}
+html body[data-melee-scene=character] .eo-stop-row{padding-top:12px;border-top:1px solid #919ba655}
+@media(max-width:700px){
+ html body[data-melee-scene=character] .eo-watch-sidebar{padding:18px 14px 12px!important;margin-top:7px;min-height:340px}}
+
+/* feature-layouts */
+
+/* CHARACTER SELECT: one metal header, dark diagonal ground and red player tray. */
+html body[data-melee-section='Endless Online']{--scene-line:#9aa7b2;--scene-fill:#434f5b}
+html body[data-melee-section='Endless Online'] .melee-scene-root{border:0;border-radius:0;box-shadow:none;background:transparent;max-width:1440px;width:100%;box-sizing:border-box;padding-inline:18px!important;margin-top:12px!important}
+/* Keep the Endless Online header and Watch rails on one grid. */
+html body[data-melee-section='Endless Online']>header{max-width:1404px;width:calc(100% - 36px);box-sizing:border-box}
+html body[data-melee-section='Endless Online'] :is(#screen-watch>.spectator-shell,main>.screen-nav){max-width:none;width:100%;align-self:stretch}
+html body[data-melee-section='Endless Online'] .melee-scene-title{margin:0 0 8px;width:100%;max-width:none;transform:none;min-height:47px;background:linear-gradient(125deg,#4a5661 0 30%,#25323e 30% 73%,#080f19 73%);border-block:2px solid #a0acb5;clip-path:polygon(16px 0,100% 0,100% 100%,0 100%,0 16px);font-size:28px}
+html body[data-melee-section='Endless Online'] .melee-scene-title>span{background:transparent;font-style:italic;padding:5px 25px;color:#0a0e14;text-shadow:0 1px #8a969e}
+html body[data-melee-section='Endless Online'] .melee-scene-title>strong{background:#030c17;border:2px solid #a0acb5;border-radius:20px;clip-path:none;box-shadow:inset 0 0 0 3px #3a4a58;transform:skewX(-15deg);font-size:24px;padding:4px 40px}
+html body[data-melee-section='Endless Online'] .eo-watch-sidebar{border:3px solid #afadb0!important;border-top:8px solid #bd4c55!important;background:repeating-linear-gradient(0deg,#661d2850 0 18px,#0c101b33 18px 25px),linear-gradient(120deg,#5b2635dd,#101625e8)!important;box-shadow:inset 0 0 0 3px #281821,0 0 0 2px #10151f!important;padding-top:33px!important}
+html body[data-melee-section='Endless Online'] .eo-watch-sidebar::before{content:'LIVE SESSION';top:0;left:10px;padding:3px 15px;transform:skewX(-12deg);background:#9e3742;border:2px solid #cc9c5b;color:#ffe075;font-size:18px}
+html body[data-melee-section='Endless Online'] .eo-metrics>div{border-bottom:1px solid #a9acb24d;padding:6px 0}
+html body[data-melee-section='Endless Online'] #eo-loot{width:100%;border-collapse:collapse}
+html body[data-melee-section='Endless Online'] #eo-loot :is(th,td){padding:8px 4px;border-bottom:1px solid #9ca1ab60}
+html body[data-melee-section='Endless Online'] #eo-loot th{background:#1c2433;color:#f3d886;text-align:left}
+html body[data-melee-section='Endless Online'] .playtest-controls{max-width:850px;margin:0 auto;width:100%;padding:14px!important;background:transparent!important}
+html body[data-melee-section='Endless Online'] .eo-controls{display:grid;grid-template-columns:1fr!important;gap:8px!important}
+html body[data-melee-section='Endless Online'] .eo-controls label{display:grid;grid-template-columns:140px minmax(0,1fr);align-items:center;padding:6px 18px;background:linear-gradient(100deg,#53606e99,#141d2bb3);border:1px solid #a2a8af80;clip-path:polygon(10px 0,calc(100% - 10px) 0,100% 50%,calc(100% - 10px) 100%,10px 100%,0 50%);font:22px MeleeMenu,sans-serif!important}
+html body[data-melee-section='Endless Online'] .eo-controls label:focus-within{background:linear-gradient(100deg,#b48d2d,#352b16)}
+html body[data-melee-section='Endless Online'] .eo-controls select{border-radius:0;background:#030812;border:1px solid #9cabb5}
+html body[data-melee-section='Endless Online'] #chat .chat-panel{border:2px solid #9aa8b5!important;background:#0a111fee!important;box-shadow:inset 0 0 0 3px #263849!important}
+@media(max-width:700px){
+ html body[data-melee-section='Endless Online'] .melee-scene-title{min-height:42px;margin:0 0 7px}
+ html body[data-melee-section='Endless Online'] .melee-scene-title>span{font-size:19px;padding:6px 12px}
+ html body[data-melee-section='Endless Online'] .melee-scene-title>strong{font-size:20px;padding:4px 20px}
+ html body[data-melee-section='Endless Online'] .eo-controls label{grid-template-columns:70px minmax(0,1fr);font-size:18px!important;padding-inline:12px}}
+html body[data-melee-section='Endless Online'] .playtest-controls>.chat-actions,html body[data-melee-section='Endless Online'] .playtest-controls .chat-actions{justify-content:flex-end}
+html body[data-melee-section='Endless Online'] .playtest-controls .chat-actions button{flex:none;width:240px;min-width:0}
+html body[data-melee-section='Endless Online'] :is(.playtest-controls,#chat)>.section-title h2,html body[data-melee-section='Endless Online'] .playtest-controls>h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+html body[data-melee-section='Endless Online'] #chat-messages .chat-message{border-radius:0!important}
+@media(min-width:900px){
+ html body[data-melee-section='Endless Online'] .eo-watch-sidebar{gap:6px;padding-bottom:8px!important}
+ html body[data-melee-section='Endless Online'] .eo-metrics{gap:8px 12px;padding:2px 4px}
+ html body[data-melee-section='Endless Online'] .eo-metrics>div{padding:2px 0}
+ html body[data-melee-section='Endless Online'] .eo-extra-content{padding:2px 4px;gap:6px}
+ html body[data-melee-section='Endless Online'] .eo-watch-sidebar .eo-breakdowns>section{padding-top:4px}
+ html body[data-melee-section='Endless Online'] .eo-watch-sidebar .eo-breakdowns h3{margin-bottom:4px}
+ html body[data-melee-section='Endless Online'] #eo-loot :is(th,td){padding:4px}
+ html body[data-melee-section='Endless Online'] .eo-stop-row{padding-top:6px}}
+
+/* Watch controls fill the tray, with room for the longer stop label. */
+html body[data-melee-section='Endless Online'] #screen-watch .eo-stop-row{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 10px;
+}
+html body[data-melee-section='Endless Online'] #screen-watch :is(#eo-stop,#eo-connect){
+ display:inline-flex;width:100%;min-width:0;min-height:44px;height:44px;
+ justify-content:center;padding:6px 26px 6px 16px;font-size:18px;
+}
+html body[data-melee-section='Endless Online'] #screen-watch #eo-handoff{
+ grid-column:1/-1;padding-inline:4px;min-height:16px;line-height:16px;
+}
+
+html body[data-melee-section='Endless Online'] #screen-watch #eo-handoff:empty{display:block}
+html body[data-melee-section='Endless Online'] #screen-watch #eo-status{
+ top:auto;bottom:8px;left:8px;right:8px;z-index:2;margin:0;pointer-events:none;
+}
+/* Keep phone Watch inside one screen, with a compact status bar and visible stats. */
+#eo-session-data{display:contents}
+@media(min-width:900px){
+ html body[data-melee-section='Endless Online'] #screen-watch .eo-stop-row{margin-top:auto}}
+
+
+@media(max-width:899px){
+ html body[data-melee-section='Endless Online'] #screen-watch{
+  display:flex;overflow:hidden;padding:2px;
+ }
+ html body[data-melee-section='Endless Online'] #screen-watch>.spectator-shell{
+  display:flex;flex:1;min-height:0;margin:0;gap:4px;
+ }
+ html body[data-melee-section='Endless Online'] #screen-watch .eo-viewer{
+  flex:1;min-height:0;width:100%;
+ }
+ html body[data-melee-section='Endless Online'] #screen-watch .eo-viewer img{
+  /* The host shares one frame sized for its largest viewer. Keep the player centered at native scale. */
+  inset:auto;top:50%;left:50%;width:auto;height:auto;min-width:100%;min-height:100%;
+  max-width:none;max-height:none;transform:translate(-50%,-50%);object-fit:cover;
+  image-rendering:pixelated;
+ }
+ html body[data-melee-section='Endless Online'] #screen-watch .eo-watch-sidebar{
+  position:relative;min-height:0;max-height:none;margin:0;align-self:stretch;overflow:visible;
+  padding:3px 5px!important;border-width:1px!important;background:#160e1d!important;
+ }
+ html body[data-melee-section='Endless Online'] #screen-watch .eo-watch-sidebar::before{display:none}
+ html body[data-melee-section='Endless Online'] .eo-watch-sidebar #eo-session-data{
+  display:block;position:absolute;z-index:4;inset:auto -1px calc(100% + 4px);
+  max-height:min(44dvh,320px);overflow:auto;overscroll-behavior:contain;
+  padding:8px;background:#180f20;border:1px solid #ae8c9a;
+ }
+ html body[data-melee-section='Endless Online'] #eo-session-data .eo-extra-stats{
+  max-height:none;overflow:visible;
+ }
+ html body[data-melee-section='Endless Online'] #screen-watch .eo-stop-row{padding:2px 4px}
+ html body[data-melee-section='Endless Online'] main>.screen-nav{padding-top:3px}}
+@media(max-width:700px){
+ html body[data-melee-section='Endless Online'] .melee-scene-title{
+  min-height:34px;margin-bottom:3px;font-size:19px;
+ }
+ html body[data-melee-section='Endless Online'] .melee-scene-title>span{padding:3px 12px}
+ html body[data-melee-section='Endless Online'] .melee-scene-title>strong{
+  padding:2px 18px;font-size:17px;
+ }
+ html body[data-melee-section='Endless Online'] .playtest-controls .eo-controls{gap:4px!important}
+ html body[data-melee-section='Endless Online'] .eo-controls label{
+  font-size:16px!important;grid-template-columns:70px minmax(0,1fr);padding:4px 9px;
+ }}
+@media(max-width:700px){
+ html body :is(.eo-metrics,.eo-vitals,#app-content table){font-variant-numeric:tabular-nums}}
+
+/* Tasks is a control desk: compact setup beside an always-visible run console. */
+html body[data-melee-section='Endless Online'] #screen-actions{overflow:hidden;padding:6px 8px}
+html body[data-melee-section='Endless Online'] #screen-actions .playtest-controls{
+ display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+ gap:20px;align-items:stretch;width:100%;max-width:none;margin:0 auto;height:100%;min-height:0;
+ padding:4px!important;overflow:hidden;
+}
+html body[data-melee-section='Endless Online'] .eo-task-setup{min-width:0;min-height:0;overflow:auto;padding:0}
+html body[data-melee-section='Endless Online'] .eo-task-note{font:14px/1.4 MeleeSIS,sans-serif;margin:0 0 12px;color:#b9c3d3}
+html body[data-melee-section='Endless Online'] .eo-task-setup #eo-form{margin:0;max-width:none}
+html body[data-melee-section='Endless Online'] .eo-task-setup .eo-controls{gap:8px!important}
+html body[data-melee-section='Endless Online'] .eo-task-setup .eo-controls label{
+ grid-template-columns:76px minmax(0,1fr);padding:6px 12px;font-size:18px!important;
+}
+html body[data-melee-section='Endless Online'] .eo-task-setup select{width:100%;min-width:0;min-height:44px;padding:7px 8px;font-size:16px}
+html body[data-melee-section='Endless Online'] .eo-task-setup .chat-actions{margin:10px 0 0;justify-content:flex-end}
+html body[data-melee-section='Endless Online'] .eo-task-setup .chat-actions #eo-start{width:230px;max-width:100%;font-size:19px}
+html body[data-melee-section='Endless Online'] .eo-task-setup :is(#eo-profile,#eo-error){font:14px/1.4 MeleeSIS,sans-serif;margin:8px 0 0}
+html body[data-melee-section='Endless Online'] .eo-task-setup :is(#eo-profile,#eo-error):empty{display:none}
+html body[data-melee-section='Endless Online'] .eo-run-panel{
+ display:flex;flex-direction:column;min-width:0;min-height:0;height:100%;overflow:hidden;
+ border:1px solid #95a3b2;background:#060d19;box-shadow:inset 0 0 0 2px #283645;
+}
+html body[data-melee-section='Endless Online'] .eo-run-panel>h3{
+ flex:none;margin:0;padding:9px 14px;border-bottom:1px solid #95a3b2;
+ background:linear-gradient(110deg,#414e5d,#172231);color:#f0d27b;font:23px/1.15 MeleeMenu,sans-serif;
+}
+html body[data-melee-section='Endless Online'] .eo-run-panel #eo-job{
+ flex:none;min-width:0;margin:0;padding:10px 14px;border-bottom:1px solid #7a8b9c55;
+ color:#d3dce7;font:14px/1.4 system-ui,sans-serif;overflow-wrap:anywhere;
+}
+html body[data-melee-section='Endless Online'] .eo-run-panel #eo-output{
+ display:block;flex:1;min-height:0;max-height:none;width:100%;margin:0;padding:12px 14px;
+ overflow:auto;overscroll-behavior:contain;white-space:pre-wrap;overflow-wrap:anywhere;
+ border:0;border-radius:0;background:#030914;color:#d4deea;font:13px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;
+ scrollbar-width:thin;outline-offset:-3px;
+}
+html body[data-melee-section='Endless Online'] .eo-run-panel[hidden]{display:none!important}
+html body[data-melee-section='Endless Online'] #screen-actions .playtest-controls[data-task-tool='market']{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+html body[data-melee-section='Endless Online'] .playtest-controls[data-task-tool='run'] #eo-task-run-form{width:100%;max-width:none;margin:0}
+html body[data-melee-section='Endless Online'] .playtest-controls[data-task-tool='market'] .eo-task-setup{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+html body[data-melee-section='Endless Online'] .playtest-controls[data-task-tool='market'] .eo-task-switch{flex:none;margin-bottom:10px}
+html body[data-melee-section='Endless Online'] #eo-auction{
+ display:grid;flex:1;min-height:0;grid-template-columns:minmax(240px,300px) minmax(0,1fr);grid-template-rows:auto auto auto minmax(0,1fr);
+ grid-template-areas:'controls results' 'filter results' 'status results' 'review results';gap:12px 24px;
+}
+html body[data-melee-section='Endless Online'] #eo-auction-form{grid-area:controls;align-self:start}
+html body[data-melee-section='Endless Online'] #eo-auction-search{grid-area:filter}
+html body[data-melee-section='Endless Online'] #eo-auction-status{grid-area:status;margin:0;align-self:start}
+html body[data-melee-section='Endless Online'] #eo-auction-review{grid-area:review;align-self:start}
+html body[data-melee-section='Endless Online'] #eo-auction #eo-market-results{grid-area:results;display:flex;flex-direction:column;min-width:0;min-height:0;overflow:hidden;gap:12px}
+html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-results{flex:1;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));align-content:start;gap:0 18px;max-height:none;min-height:0;overflow:auto;align-self:stretch}
+/* Buy and Sell share toolbar slots. Sell adds two summary sections above inventory. */
+@media(min-width:801px){
+ html body[data-melee-section='Endless Online'] #eo-auction{
+  grid-template-columns:minmax(230px,min(26vw,360px)) minmax(0,1fr) max-content;
+  grid-template-areas:'controls filter balance' 'status status status' 'review review review' 'results results results';
+  grid-template-rows:auto auto auto minmax(0,1fr);
+  gap:0 20px;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-form{
+  display:flex;align-self:start;align-items:stretch;margin:0;min-width:0;max-width:none;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-form>label{
+  flex:1;min-width:0;grid-template-columns:auto minmax(0,1fr);gap:10px;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-form select{min-height:36px}
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-search{position:relative}
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-search label{
+  position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-search input{min-height:50px}
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-balance{
+  grid-area:balance;align-self:start;align-items:center;min-height:50px;margin:0;white-space:nowrap;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-status:not(:empty),
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-market-results{
+  margin-top:12px;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction:has(#eo-auction-owned:not([hidden])) #eo-market-results{
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto minmax(0,1fr);gap:8px 20px;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-owned{grid-column:1}
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-collections{
+  grid-column:2;min-height:0;max-height:none;border-inline-start:1px solid #8aa6c45c;padding-inline-start:18px;overflow:visible;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction :is(#eo-auction-owned-rows,#eo-auction-collection-rows){
+  grid-template-columns:1fr;max-height:clamp(84px,23vh,176px);overflow:auto;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction:has(#eo-auction-owned:not([hidden])) #eo-auction-results{
+  grid-column:1/-1;grid-row:2;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));
+ }}
+@media(max-width:800px){
+ html body[data-melee-section='Endless Online'] #screen-actions{padding:2px}
+ html body[data-melee-section='Endless Online'] #screen-actions .playtest-controls{grid-template-columns:minmax(0,1fr);grid-template-rows:max-content minmax(100px,1fr);gap:10px;padding:0!important}
+ html body[data-melee-section='Endless Online'] .eo-task-setup{min-height:max-content;overflow:visible;padding:0}
+ html body[data-melee-section='Endless Online'] #eo-auction{display:flex;flex-direction:column;gap:8px;overflow:auto}
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-market-results{flex:1;min-height:180px;overflow:auto}
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-results:not(:empty){flex:1;max-height:none;min-height:100px}
+ html body[data-melee-section='Endless Online'] #eo-auction-form{align-self:stretch;width:100%;box-sizing:border-box;flex:none}
+ html body[data-melee-section='Endless Online'] #eo-auction>:is(#eo-auction-status,#eo-auction-search,#eo-auction-review){flex:none}
+ html body[data-melee-section='Endless Online'] .eo-task-note{margin-bottom:6px;font:13px/1.35 system-ui,sans-serif}
+ html body[data-melee-section='Endless Online'] .eo-task-setup .eo-controls{gap:5px!important}
+ html body[data-melee-section='Endless Online'] .eo-task-setup .eo-controls label{padding-block:3px}
+ html body[data-melee-section='Endless Online'] .eo-task-setup .chat-actions{margin-top:5px}
+ html body[data-melee-section='Endless Online'] .eo-run-panel>h3{font-size:20px;padding:7px 10px}
+ html body[data-melee-section='Endless Online'] .eo-run-panel #eo-job{font-size:13px;padding:7px 10px}
+ html body[data-melee-section='Endless Online'] .eo-run-panel #eo-output{padding:9px 10px;font-size:12px}}
+@media(max-width:800px) and (max-height:700px){
+ html body[data-melee-section='Endless Online'] #screen-actions{overflow:auto}
+ html body[data-melee-section='Endless Online'] #screen-actions .playtest-controls{height:auto;overflow:visible;grid-template-rows:auto 200px}}
+
+/* Hunt membership is contextual to the chosen hunt, never inferred from its map. */
+html body[data-melee-section='Endless Online'] #eo-hunt-membership{margin:10px 0 0;padding:8px 10px;border-left:2px solid #b18c48;background:#0b1523}
+html body[data-melee-section='Endless Online'] #eo-hunt-membership:empty{display:none}
+html body[data-melee-section='Endless Online'] #eo-hunt-membership p{margin:0;font:14px/1.5 system-ui,sans-serif;color:#bdc8d8;overflow-wrap:anywhere}
+html body[data-melee-section='Endless Online'] #eo-hunt-membership strong{font-weight:600;color:#e1bd65}
+
+html body[data-melee-section='Endless Online'] .eo-controls>#eo-hunt-membership{margin:0 10px 2px}
+
+/* Auction uses the existing task setup column and leaves the run console visible. */
+html body[data-melee-section='Endless Online'] .eo-task-switch{display:flex;flex-wrap:wrap;gap:4px;margin:0 0 12px;padding:0}
+html body[data-melee-section='Endless Online'] .eo-task-switch>.hub-utility-tool{font-size:16px!important;padding-inline:10px!important}
+html body[data-melee-section='Endless Online'] #eo-auction input{width:100%;min-width:0;padding:6px;box-sizing:border-box}
+html body[data-melee-section='Endless Online'] #eo-auction :is(p,label,li){font:14px/1.4 system-ui,sans-serif}
+html body[data-melee-section='Endless Online'] #eo-auction [hidden]{display:none!important}
+html body[data-melee-section='Endless Online'] #eo-auction-results{margin:0;padding:0;list-style:none}
+html body[data-melee-section='Endless Online'] #eo-auction-results:not(:empty){max-height:200px;overflow:auto;overscroll-behavior:contain}
+html body[data-melee-section='Endless Online'] #eo-auction-results li{display:flex;gap:8px;align-items:center;justify-content:space-between;border-top:1px solid #8aa6c45c;min-height:44px;overflow-wrap:anywhere}
+html body[data-melee-section='Endless Online'] #eo-auction-results button{flex-shrink:0;font-size:15px!important}
+html body[data-melee-section='Endless Online'] #eo-auction-review{border-top:1px solid #95a3b2;padding-top:6px}
+
+html body[data-melee-section='Endless Online'] #eo-auction-item-field>label{display:block;padding:3px 0;background:none;border:0;clip-path:none;font:14px/1.4 system-ui,sans-serif!important}
+html body[data-melee-section='Endless Online'] #eo-auction-matches{list-style:none;margin:0;padding:0;min-height:0;flex:1;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));align-content:start;gap:8px;overflow:auto;overscroll-behavior:contain}
+html body[data-melee-section='Endless Online'] #eo-auction-matches button{
+ width:100%;min-height:44px;text-align:left;border-radius:0;overflow-wrap:anywhere
+}
+html body[data-melee-section='Endless Online'] #eo-auction-search-status:empty{display:none}
+
+/* Original EO inventory art; shared by matches, result rows and reviews. */
+html body[data-melee-section='Endless Online'] .eo-item-icon{width:32px;height:32px;object-fit:contain;flex:0 0 32px;vertical-align:middle;margin:0;filter:none}
+html body[data-melee-section='Endless Online'] .eo-item-label{display:flex;align-items:center;gap:8px;min-width:0;flex:1}
+html body[data-melee-section='Endless Online'] .eo-item-label>span{min-width:0;overflow-wrap:anywhere}
+html body[data-melee-section='Endless Online'] .eo-listing-group>span{display:grid;gap:3px}
+html body[data-melee-section='Endless Online'] .eo-listing-group strong{font:16px/1.25 MeleeSIS,sans-serif}
+html body[data-melee-section='Endless Online'] .eo-listing-group small{color:#b9c3d3;font:13px/1.35 MeleeSIS,sans-serif}
+html body[data-melee-section='Endless Online'] #eo-auction-review-text{display:flex;gap:8px;align-items:center}
+html body[data-melee-section='Endless Online'] #eo-auction-matches button{display:flex;gap:8px;align-items:center}
+html body[data-melee-section='Endless Online'] #eo-auction-sell-filter>label{display:block;background:none;padding:3px 0;font:14px/1.4 system-ui,sans-serif}
+html body[data-melee-section='Endless Online'] #eo-auction-sell-search{width:100%;box-sizing:border-box}
+html body[data-melee-section='Endless Online'] #eo-auction-filter-status{margin:4px 0;font:14px/1.4 system-ui,sans-serif}
+html body[data-melee-section='Endless Online'] #eo-auction-filter-status:empty{display:none}
+
+/* The market's initial state is useful: inventory on Sell, item choices on Buy. */
+html body[data-melee-section='Endless Online'] #eo-auction-buy-catalog{display:flex;flex:1;min-height:0;flex-direction:column;gap:10px}
+html body[data-melee-section='Endless Online'] .eo-market-heading{display:flex;gap:12px;align-items:baseline;justify-content:space-between}
+html body[data-melee-section='Endless Online'] .eo-market-heading h3{margin:0;font:20px/1.3 MeleeMenu,sans-serif;color:#f0d27b}
+html body[data-melee-section='Endless Online'] .eo-market-heading>span{font:14px/1.4 system-ui,sans-serif;color:#bfcadd}
+html body[data-melee-section='Endless Online'] .eo-market-pages{display:flex;gap:12px;align-items:center;justify-content:center;flex:none}
+html body[data-melee-section='Endless Online'] #eo-auction-owned{flex:none;border-bottom:1px solid #8aa6c45c;padding-bottom:10px}
+html body[data-melee-section='Endless Online'] #eo-auction-owned-rows{max-height:min(30vh,240px);overflow:auto}
+html body[data-melee-section='Endless Online'] :is(#eo-auction-owned-rows,#eo-auction-collection-rows){list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:8px}
+html body[data-melee-section='Endless Online'] :is(#eo-auction-owned-rows,#eo-auction-collection-rows) li{padding:5px 0}
+html body[data-melee-section='Endless Online'] #eo-auction-matches button>span{min-width:0;overflow-wrap:anywhere}
+
+html body[data-melee-section='Endless Online'] #eo-auction-matches button{font:15px/1.3 MeleeMenu,sans-serif!important;min-width:0;width:100%!important;box-sizing:border-box;padding:7px 10px}
+
+/* Collection groups share the market header and row alignment. */
+html body[data-melee-section='Endless Online'] #eo-auction-collections{flex:0 1 auto;min-height:90px;max-height:40%;overflow:auto;border-bottom:1px solid #8aa6c45c;padding-bottom:10px}
+html body[data-melee-section='Endless Online'] #eo-auction-collection-rows li{display:flex;align-items:center;justify-content:space-between;gap:10px}
+html body[data-melee-section='Endless Online'] #eo-auction-collections .eo-market-heading{align-items:center;flex-wrap:wrap}
+html body[data-melee-section='Endless Online'] .eo-collection-actions{display:flex;flex-wrap:wrap;gap:4px 8px}
+.eo-collection-heading{display:inline-flex;align-items:center;gap:8px}
+.eo-collection-spinner{width:.75em;height:.75em;border:2px solid #f0d27b55;border-top-color:#f0d27b;border-radius:50%;animation:eo-collection-spin .7s linear infinite}
+.eo-collection-spinner[hidden]{display:none}
+@keyframes eo-collection-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.eo-collection-spinner{animation:none}}
+
+html body[data-melee-section='Endless Online'] :is(#eo-auction-owned-status,#eo-auction-collections-status):empty{display:none}
+
+/* Icon-rich hunt choices retain the existing select as the form value/fallback. */
+html body[data-melee-section='Endless Online'] :is(#eo-target,#eo-hunt-picker)[hidden]{display:none!important}
+html body[data-melee-section='Endless Online'] #eo-hunt-picker{display:flex;align-items:center;gap:10px;width:100%!important;min-width:0;min-height:54px;box-sizing:border-box;text-align:left;font-size:17px!important;padding:5px 12px!important}
+html body[data-melee-section='Endless Online'] .eo-hunt-icon{width:44px;height:44px;flex:0 0 44px;object-fit:contain;filter:none}
+html body[data-melee-section='Endless Online'] #eo-hunt-picker>span{min-width:0;flex:1;overflow-wrap:anywhere}
+html body[data-melee-section='Endless Online'] #eo-hunt-picker::after{content:'▾';margin-left:auto}
+html body[data-melee-section='Endless Online'] #eo-hunt-dialog{color:#e2e8f0;background:#081523;border:2px solid #9aa7b2;border-radius:0;padding:16px;width:min(760px,calc(100vw - 32px));max-height:calc(100dvh - 40px);box-sizing:border-box;overflow:auto}
+html body[data-melee-section='Endless Online'] #eo-hunt-dialog::backdrop{background:#020815c9}
+html body[data-melee-section='Endless Online'] .eo-hunt-dialog-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+html body[data-melee-section='Endless Online'] .eo-hunt-dialog-heading h2{margin:0;color:#f0d27b;font:24px/1.2 MeleeMenu,sans-serif}
+html body[data-melee-section='Endless Online'] #eo-hunt-choices{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+html body[data-melee-section='Endless Online'] #eo-hunt-choices button{width:100%!important;box-sizing:border-box;display:flex;align-items:center;gap:10px;text-align:left;min-height:60px;padding:6px 12px!important;font-size:17px!important}
+html body[data-melee-section='Endless Online'] #eo-hunt-choices button>span{min-width:0;overflow-wrap:anywhere}
+html body[data-melee-section='Endless Online'] .eo-task-setup>nav.eo-task-switch{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:660px;gap:12px}
+html body[data-melee-section='Endless Online'] .eo-task-setup>nav.eo-task-switch>button{min-width:0;width:100%!important;box-sizing:border-box;padding-inline:18px!important;font-size:18px!important}
+@media(max-width:600px){
+ html body[data-melee-section='Endless Online'] #eo-hunt-choices{grid-template-columns:minmax(0,1fr)}
+ html body[data-melee-section='Endless Online'] .eo-task-setup>nav.eo-task-switch{
+  grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) minmax(0,1fr);gap:8px;
+ }
+ html body[data-melee-section='Endless Online'] .eo-task-setup>nav.eo-task-switch>button{
+  font-size:clamp(13px,3.8vw,16px)!important;padding-inline:8px!important;
+ }}
+
+/* Actions keeps one mounted workspace; chat and market occupy its full body. */
+html body[data-melee-section='Endless Online'] #screen-actions .playtest-controls[data-task-tool='codex']{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);height:100%;overflow:hidden}
+html body[data-melee-section='Endless Online'] .playtest-controls[data-task-tool='codex'] .eo-task-setup{display:flex;flex-direction:column;min-height:0;overflow:hidden}
+html body[data-melee-section='Endless Online'] .playtest-controls[data-task-tool='codex'] .eo-task-switch{flex:none}
+html body[data-melee-section='Endless Online'] .eo-task-setup #chat{flex:1;min-height:0;margin:0;display:flex;flex-direction:column;overflow:hidden}
+html body[data-melee-section='Endless Online'] .eo-task-setup #chat[hidden]{display:none!important}
+html body[data-melee-section='Endless Online'] .eo-task-setup #chat .chat-panel{flex:1;min-height:0;height:auto}
+/* Embedded chat owns the remaining height; no inherited heading spacer. */
+html body[data-melee-section='Endless Online'] .eo-task-setup #chat>.section-title{margin:0;padding:0 0 4px;min-height:0}
+html body[data-melee-section='Endless Online'] .eo-task-setup #chat>.section-title:has(#chat-status[hidden]){display:none}
+html body[data-melee-section='Endless Online'] .playtest-controls[data-task-tool='codex'] .eo-task-switch{margin-bottom:6px}
+html body[data-melee-section='Endless Online'] #screen-actions:has([data-task-tool='codex']){padding-block:0}
+
+
+/* Activity uses the session tray; the game image and HUD remain unobstructed. */
+html body[data-melee-section='Endless Online'] .eo-activity{display:block;flex:none;padding:3px 4px;margin:0 0 5px;text-transform:none}
+html body[data-melee-section='Endless Online'] #eo-activity-current{display:block;flex:1;min-width:0;margin-left:auto;text-align:left;color:#d4deea;font:14px/1.4 MeleeSIS,sans-serif;overflow-wrap:anywhere}
+html body[data-melee-section='Endless Online'] #eo-activity-summary{margin:4px 0 0;color:#d4deea;font:12px/1.45 MeleeSIS,sans-serif;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+/* Desktop badge and activity share the tray's reserved header row. */
+@media(min-width:900px){
+ html body[data-melee-section='Endless Online'] .eo-watch-sidebar>.eo-activity{position:absolute;top:0;right:10px;left:184px;height:30px;display:flex;align-items:center;justify-content:flex-end;padding:0;margin:0}
+ html body[data-melee-section='Endless Online'] .eo-watch-sidebar #eo-activity-current{text-align:right;line-height:1.1}}
+
+html body[data-melee-section='Endless Online'] #eo-activity-timing-note{margin:0 0 6px;font:14px/1.4 MeleeSIS,sans-serif;color:#b9c3d3}
+html body[data-melee-section='Endless Online'] #eo-activity-times{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;margin:0;font:14px/1.4 MeleeSIS,sans-serif}
+html body[data-melee-section='Endless Online'] #eo-activity-times>div{display:flex;justify-content:space-between;gap:8px;min-width:0}
+html body[data-melee-section='Endless Online'] #eo-activity-times dd{margin:0;white-space:nowrap;font-variant-numeric:tabular-nums}
+
+html body[data-melee-section='Endless Online'] #eo-activity-timing-note:empty{display:none}
+html body[data-melee-section='Endless Online'] #eo-session-data>.eo-breakdowns{flex:none;min-height:0;margin:0 0 8px}
+html body[data-melee-section='Endless Online'] #eo-session-data>.eo-breakdowns>section{padding:0 4px;max-height:160px;overflow:auto}
+html body[data-melee-section='Endless Online'] #eo-session-data>.eo-breakdowns h3{margin:4px 0;font-size:16px}
+html body[data-melee-section='Endless Online'] #eo-loot :is(th,td){padding:4px;font:14px/1.4 MeleeSIS,sans-serif}
+
+html body[data-melee-section='Endless Online'] #eo-activity-times>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:2px 0}
+html body[data-melee-section='Endless Online'] #eo-activity-times dd{text-align:right}
+html body[data-melee-section='Endless Online'] .eo-extra-content{padding-top:4px}
+/* Keep the full metrics → drops → duration hierarchy compact in the tray. */
+html body[data-melee-section='Endless Online'] .eo-watch-sidebar .eo-metrics{margin:0;gap:4px 12px;padding:2px 4px}
+html body[data-melee-section='Endless Online'] .eo-watch-sidebar .eo-metrics>div{padding:2px 0}
+html body[data-melee-section='Endless Online'] .eo-watch-sidebar .eo-metrics dd{margin:2px 0 0;line-height:1.1}
+html body[data-melee-section='Endless Online'] .eo-watch-sidebar .eo-extra-content{gap:0;padding:0 4px}
+html body[data-melee-section='Endless Online'] .eo-watch-sidebar #eo-activity-times{gap:0}
+@media(max-width:899px){
+ html body[data-melee-section='Endless Online'] .eo-watch-sidebar #eo-session-data{max-height:min(52dvh,400px)}}
+html body[data-melee-section='Endless Online'] #eo-activity-times>div{padding:0;line-height:1.2}
+html body[data-melee-section='Endless Online'] .eo-watch-sidebar .eo-metrics dt{line-height:1.2}
+
+
+/* Market balance shares the session's Melee label/value typography. */
+html body[data-melee-section='Endless Online'] .eo-market-balance{display:flex;align-items:baseline;justify-content:flex-end;gap:10px;margin:4px 0 10px;font:16px/1.3 MeleeSIS,sans-serif}
+html body[data-melee-section='Endless Online'] .eo-market-balance strong{font:22px/1.2 MeleeMenu,sans-serif;color:#f2d56c;font-variant-numeric:tabular-nums}
+
+/* Compact sale notices on existing Melee navigation. */
+html body[data-melee-section='Endless Online'] :is(#eo-actions-tab,#eo-task-market)>.eo-market-badge{
+ position:absolute;z-index:2;right:4px;top:0;display:grid;place-items:center;
+ min-width:20px;height:20px;padding-inline:4px;box-sizing:border-box;
+ border:1px solid #ffd575;border-radius:50%;background:radial-gradient(circle at 35% 27%,#9e392e,#50141a 75%);
+ color:#fff1aa;font:13px/1 MeleeSIS,sans-serif;text-shadow:none;pointer-events:none;
+}
+html body[data-melee-section='Endless Online'] .eo-market-badge[hidden]{display:none!important}
+html body[data-melee-section='Endless Online'] #eo-actions-tab>.eo-market-badge{right:auto;left:calc(50% + 3em)}
+
+/* Keep review and short progress messages from moving inventory under the pointer. */
+html body[data-melee-section='Endless Online'] #eo-auction{position:relative}
+html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-status,
+html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-status:not(:empty){
+ display:block;min-height:1.5em;margin:4px 0 0;
+}
+html body[data-melee-section='Endless Online'] #eo-review-dialog{
+ position:fixed;inset:0;margin:auto;width:min(440px,calc(100vw - 32px));max-height:calc(100dvh - 32px);
+ padding:0;box-sizing:border-box;overflow:auto;color:#d6ddeb;background:#0b1424;border:1px solid #95a3b2;box-shadow:0 12px 36px #0009;
+}
+#eo-review-dialog #eo-auction-review :is(p,label,input,select){font-family:MeleeSIS,sans-serif!important}
+#eo-review-dialog::backdrop{background:#010819aa}
+html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-review:not([hidden]){
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:16px;border:none;
+}
+#eo-review-dialog :is(p,label,.eo-task-switch){grid-column:1/-1;margin:0;min-width:0}
+#eo-review-dialog #eo-auction-review-text{color:#f6d575;font-size:18px;line-height:1.25}
+#eo-review-dialog #eo-auction-review :is(input,select){display:block;margin-top:7px;width:100%;box-sizing:border-box;min-width:0}
+#eo-review-dialog .eo-task-switch{display:flex;justify-content:center;gap:8px}
+@media(min-width:470px){
+ #eo-review-dialog #eo-auction-quantity-field:not([hidden]),#eo-review-dialog #eo-auction-quantity-field:not([hidden])+#eo-auction-price-field{grid-column:auto}}
+
+/* Both market views use one stationary tool column and one scrolling item pane. */
+html body[data-melee-section='Endless Online'] .eo-market-sidebar{display:contents}
+@media(min-width:801px){
+ html body[data-melee-section='Endless Online'] #eo-auction{
+  grid-template-columns:clamp(288px,27%,390px) minmax(0,1fr);
+  grid-template-rows:minmax(0,1fr);grid-template-areas:'tools items';gap:18px;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-sidebar{
+  grid-area:tools;display:flex;flex-direction:column;gap:5px;min-height:0;overflow:auto;
+  padding-right:14px;border-right:1px solid #8aa6c45c;scrollbar-gutter:stable;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-sidebar>*{flex:none}
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-balance{
+  align-self:stretch;justify-content:space-between;min-height:0;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-form{align-self:stretch}
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-collections{
+  border-inline-start:0;padding-inline-start:0;max-height:none;overflow:visible;
+ }
+ /* Keep the controls visible while long lists share the remaining height. */
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-sidebar :is(#eo-auction-owned,#eo-auction-collections){
+  display:flex;flex-direction:column;flex:0 1 auto;min-height:min-content;padding-bottom:4px;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-sidebar :is(#eo-auction-owned-rows,#eo-auction-collection-rows){
+  min-height:0;max-height:none;overflow:auto;flex:0 1 auto;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-sidebar :is(#eo-auction-owned-rows,#eo-auction-collection-rows):not(:empty){
+  min-height:54px;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-sidebar :is(.eo-market-heading,p){
+  flex:none;margin-block:0;gap:4px 8px;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-sidebar #eo-auction-status:empty{display:none}
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-sidebar #eo-auction-form>label{padding-block:3px}
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-sidebar #eo-auction-search input{min-height:42px}
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-collection-actions,
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-collections .eo-market-heading{flex-wrap:wrap}
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-market-results,
+ html body[data-melee-section='Endless Online'] #eo-auction:has(#eo-auction-owned:not([hidden])) #eo-market-results{
+  grid-area:items;display:flex;flex-direction:column;margin-top:0;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-buy-catalog{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto minmax(0,1fr);align-items:center;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction .eo-market-pages{grid-column:2;grid-row:1;margin:0}
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-matches{grid-column:1/-1;grid-row:2;align-self:stretch}}
+@media(max-width:800px){
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-form{
+  display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;
+ }
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-form>label{min-width:0}
+ html body[data-melee-section='Endless Online'] #eo-auction #eo-auction-collections{
+  flex:none;max-height:none;
+ }}
+
+/* back-navigation */
+
+html body[data-melee-section='Endless Online'] .hub-has-back>.melee-scene-title{max-width:100%;padding-right:140px;box-sizing:border-box}
+html body[data-melee-section='Endless Online'] a.melee-back{top:0}
+@media(max-width:700px){
+ html body[data-melee-section='Endless Online'] a.melee-back{top:-5px}
+ html body[data-melee-section='Endless Online'] .hub-has-back>.melee-scene-title{max-width:100%;padding-right:98px}}
+
+/* playtest-start */
+
+
+/* A live start cue and stream placeholders are mutually exclusive. */
+.eo-viewer[data-start-cue=playing] :is(#eo-empty,#eo-status){display:none!important}
+
+html body.endless-page footer{display:none}

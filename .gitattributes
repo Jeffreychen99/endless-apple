@@ -29,3 +29,7 @@
 *.command text eol=lf
 
 .githooks/* text eol=lf
+
+home-hub/public/endless.html filter=sourceonly eol=lf
+home-hub/public/endless.js filter=sourceonly eol=lf
+home-hub/**/*.mjs text eol=lf

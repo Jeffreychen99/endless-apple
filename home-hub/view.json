@@ -1,0 +1,31 @@
+{
+  "id": "endless",
+  "title": "Endless Online",
+  "paths": [
+    "/endless"
+  ],
+  "home": "/endless",
+  "warm": "/endless",
+  "script": "/endless.js",
+  "entry": "public/endless.js",
+  "shortcuts": [
+    [
+      "Watch",
+      "/endless#watch"
+    ],
+    [
+      "Tasks",
+      "/endless#tasks"
+    ],
+    [
+      "Ask Codex",
+      "/endless#codex"
+    ]
+  ],
+  "build": {
+    "prepare": "prepare.py"
+  },
+  "scene": "theme/scene.js",
+  "styles": "theme/integration.css",
+  "preview": "preview.svg"
+}
